@@ -1,0 +1,895 @@
+/Users/milfred/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+2026-02-20 13:35:05,393 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-20 13:35:05,394 - __main__ - INFO - ============================================================
+2026-02-20 13:35:05,394 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-20 13:35:05,394 - __main__ - INFO - Capital: $500
+2026-02-20 13:35:05,394 - __main__ - INFO - Max Daily Loss: $50
+2026-02-20 13:35:05,394 - __main__ - INFO - Leverage: 3x
+2026-02-20 13:35:05,394 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-20 13:35:05,394 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-20 13:35:05,394 - __main__ - INFO - ============================================================
+2026-02-21 00:00:02,080 - __main__ - INFO - 📊 Daily Summary: P&L $0.00, Trades: 0
+2026-02-22 00:01:05,153 - __main__ - INFO - 📊 Daily Summary: P&L $0.00, Trades: 0
+2026-02-23 00:02:41,988 - __main__ - INFO - 📊 Daily Summary: P&L $0.00, Trades: 0
+2026-02-23 10:36:02,490 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 10:36:02,492 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 10:36:02,492 - __main__ - INFO - ============================================================
+2026-02-23 10:36:02,492 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 10:36:02,492 - __main__ - INFO - Capital: $1247
+2026-02-23 10:36:02,493 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 10:36:02,493 - __main__ - INFO - Leverage: 5x
+2026-02-23 10:36:02,493 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 10:36:02,493 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 10:36:02,493 - __main__ - INFO - ============================================================
+2026-02-23 10:52:19,041 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 10:52:19,042 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 10:52:19,042 - __main__ - INFO - ============================================================
+2026-02-23 10:52:19,043 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 10:52:19,043 - __main__ - INFO - Capital: $1247
+2026-02-23 10:52:19,043 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 10:52:19,043 - __main__ - INFO - Leverage: 5x
+2026-02-23 10:52:19,043 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 10:52:19,043 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 10:52:19,043 - __main__ - INFO - ============================================================
+2026-02-23 10:59:21,898 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 10:59:21,899 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 10:59:21,902 - __main__ - ERROR - Failed to start command handler: name 'threading' is not defined
+2026-02-23 10:59:21,903 - __main__ - INFO - ============================================================
+2026-02-23 10:59:21,903 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 10:59:21,903 - __main__ - INFO - Capital: $1247
+2026-02-23 10:59:21,903 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 10:59:21,903 - __main__ - INFO - Leverage: 5x
+2026-02-23 10:59:21,903 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 10:59:21,903 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 10:59:21,903 - __main__ - INFO - ============================================================
+2026-02-23 11:01:13,250 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 11:01:13,251 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 11:01:13,253 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-23 11:01:13,254 - __main__ - INFO - ============================================================
+2026-02-23 11:01:13,254 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 11:01:13,254 - __main__ - INFO - Capital: $1247
+2026-02-23 11:01:13,254 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 11:01:13,254 - __main__ - INFO - Leverage: 5x
+2026-02-23 11:01:13,254 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 11:01:13,254 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 11:01:13,254 - __main__ - INFO - ============================================================
+2026-02-23 11:35:44,197 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 11:35:44,199 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 11:35:44,199 - __main__ - INFO - ✓ TAAPI.IO integration configured
+2026-02-23 11:35:44,201 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-23 11:35:44,202 - __main__ - INFO - ============================================================
+2026-02-23 11:35:44,202 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 11:35:44,202 - __main__ - INFO - Capital: $1247
+2026-02-23 11:35:44,202 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 11:35:44,202 - __main__ - INFO - Leverage: 5x
+2026-02-23 11:35:44,202 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 11:35:44,202 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 11:35:44,202 - __main__ - INFO - ============================================================
+2026-02-23 11:35:46,437 - __main__ - INFO - ✓ TAAPI RSI fetched: 46.81
+2026-02-23 11:35:46,439 - __main__ - INFO - TAAPI RSI: 46.81
+2026-02-23 11:40:48,587 - __main__ - INFO - ✓ TAAPI RSI fetched: 46.99
+2026-02-23 11:40:48,590 - __main__ - INFO - TAAPI RSI: 46.99
+2026-02-23 11:42:22,222 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 11:42:22,222 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 11:42:22,222 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-23 11:42:22,223 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-23 11:42:22,225 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-23 11:42:22,225 - __main__ - INFO - ============================================================
+2026-02-23 11:42:22,226 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 11:42:22,226 - __main__ - INFO - Capital: $1247
+2026-02-23 11:42:22,227 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 11:42:22,227 - __main__ - INFO - Leverage: 5x
+2026-02-23 11:42:22,227 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 11:42:22,227 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 11:42:22,227 - __main__ - INFO - ============================================================
+2026-02-23 11:42:25,407 - __main__ - INFO - ✓ TAAPI RSI fetched: 47.47
+2026-02-23 11:42:25,409 - __main__ - INFO - TAAPI RSI: 47.47
+2026-02-23 11:47:27,380 - __main__ - INFO - ✓ TAAPI RSI fetched: 46.48
+2026-02-23 11:47:27,383 - __main__ - INFO - TAAPI RSI: 46.48
+2026-02-23 11:52:29,717 - __main__ - INFO - ✓ TAAPI RSI fetched: 46.99
+2026-02-23 11:52:29,719 - __main__ - INFO - TAAPI RSI: 46.99
+2026-02-23 11:57:31,962 - __main__ - INFO - ✓ TAAPI RSI fetched: 47.71
+2026-02-23 11:57:31,963 - __main__ - INFO - TAAPI RSI: 47.71
+2026-02-23 12:02:34,350 - __main__ - INFO - ✓ TAAPI RSI fetched: 47.13
+2026-02-23 12:02:34,352 - __main__ - INFO - TAAPI RSI: 47.13
+2026-02-23 12:07:36,646 - __main__ - INFO - ✓ TAAPI RSI fetched: 46.83
+2026-02-23 12:07:36,648 - __main__ - INFO - TAAPI RSI: 46.83
+2026-02-23 12:12:38,935 - __main__ - INFO - ✓ TAAPI RSI fetched: 47.38
+2026-02-23 12:12:38,937 - __main__ - INFO - TAAPI RSI: 47.38
+2026-02-23 12:17:41,243 - __main__ - INFO - ✓ TAAPI RSI fetched: 48.25
+2026-02-23 12:17:41,245 - __main__ - INFO - TAAPI RSI: 48.25
+2026-02-23 12:22:43,428 - __main__ - INFO - ✓ TAAPI RSI fetched: 47.82
+2026-02-23 12:22:43,430 - __main__ - INFO - TAAPI RSI: 47.82
+2026-02-23 12:27:45,644 - __main__ - INFO - ✓ TAAPI RSI fetched: 47.26
+2026-02-23 12:27:45,646 - __main__ - INFO - TAAPI RSI: 47.26
+2026-02-23 12:32:48,048 - __main__ - INFO - ✓ TAAPI RSI fetched: 47.09
+2026-02-23 12:32:48,050 - __main__ - INFO - TAAPI RSI: 47.09
+2026-02-23 12:32:48,702 - __main__ - ERROR - Error placing order: name 'ORDER_TYPE_STOP_MARKET' is not defined
+2026-02-23 12:37:49,698 - __main__ - INFO - BTCUSDT: New peak profit: +1.30%
+2026-02-23 12:42:50,718 - __main__ - INFO - BTCUSDT: New peak profit: +1.51%
+2026-02-23 13:22:58,272 - __main__ - INFO - BTCUSDT: New peak profit: +1.78%
+2026-02-23 13:33:01,407 - __main__ - INFO - BTCUSDT: New peak profit: +2.67%
+2026-02-23 13:49:07,583 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 13:49:07,584 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 13:49:07,585 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-23 13:49:07,585 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-23 13:49:07,586 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-23 13:49:07,586 - __main__ - INFO - ============================================================
+2026-02-23 13:49:07,586 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 13:49:07,586 - __main__ - INFO - Capital: $1247
+2026-02-23 13:49:07,587 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 13:49:07,587 - __main__ - INFO - Leverage: 5x
+2026-02-23 13:49:07,587 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 13:49:07,587 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 13:49:07,587 - __main__ - INFO - ============================================================
+2026-02-23 13:59:10,181 - __main__ - INFO - BTCUSDT: New peak profit: +0.51%
+2026-02-23 14:04:18,426 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 14:04:18,428 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 14:04:18,428 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-23 14:04:18,428 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-23 14:04:18,430 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-23 14:04:18,603 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-23 14:04:18,604 - __main__ - INFO - ============================================================
+2026-02-23 14:04:18,604 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 14:04:18,604 - __main__ - INFO - Capital: $1247
+2026-02-23 14:04:18,604 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 14:04:18,604 - __main__ - INFO - Leverage: 5x
+2026-02-23 14:04:18,604 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 14:04:18,604 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 14:04:18,604 - __main__ - INFO - ============================================================
+2026-02-23 14:04:19,441 - __main__ - INFO - BTCUSDT: New peak profit: +0.41%
+2026-02-23 14:07:30,594 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 14:07:30,595 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 14:07:30,595 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-23 14:07:30,595 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-23 14:07:30,600 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-23 14:07:30,940 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-23 14:07:30,940 - __main__ - INFO - ============================================================
+2026-02-23 14:07:30,940 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 14:07:30,941 - __main__ - INFO - Capital: $1247
+2026-02-23 14:07:30,941 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 14:07:30,941 - __main__ - INFO - Leverage: 5x
+2026-02-23 14:07:30,941 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 14:07:30,941 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 14:07:30,941 - __main__ - INFO - ============================================================
+2026-02-23 14:07:31,796 - __main__ - INFO - BTCUSDT: New peak profit: +0.34%
+2026-02-23 14:17:33,878 - __main__ - INFO - BTCUSDT: New peak profit: +0.98%
+2026-02-23 14:27:35,759 - __main__ - INFO - BTCUSDT: New peak profit: +1.15%
+2026-02-23 14:37:37,700 - __main__ - INFO - BTCUSDT: New peak profit: +1.28%
+2026-02-23 14:57:41,487 - __main__ - INFO - BTCUSDT: New peak profit: +1.33%
+2026-02-23 15:22:46,644 - __main__ - INFO - BTCUSDT: New peak profit: +1.90%
+2026-02-23 15:27:47,670 - __main__ - INFO - BTCUSDT: New peak profit: +1.97%
+2026-02-23 15:37:49,683 - __main__ - INFO - BTCUSDT: New peak profit: +3.48%
+2026-02-23 15:42:50,748 - __main__ - INFO - BTCUSDT: New peak profit: +4.84%
+2026-02-23 16:49:26,033 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 16:49:26,035 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 16:49:26,036 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-23 16:49:26,036 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-23 16:49:26,037 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-23 16:49:26,213 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-23 16:49:26,214 - __main__ - INFO - ============================================================
+2026-02-23 16:49:26,214 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 16:49:26,214 - __main__ - INFO - Capital: $1247
+2026-02-23 16:49:26,214 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 16:49:26,214 - __main__ - INFO - Leverage: 5x
+2026-02-23 16:49:26,214 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 16:49:26,214 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 16:49:26,214 - __main__ - INFO - ============================================================
+2026-02-23 16:49:27,152 - __main__ - INFO - BTCUSDT: New peak profit: +3.68%
+2026-02-23 16:54:28,087 - __main__ - INFO - BTCUSDT: New peak profit: +4.67%
+2026-02-23 16:59:29,062 - __main__ - INFO - BTCUSDT: New peak profit: +4.90%
+2026-02-23 17:04:30,024 - __main__ - INFO - BTCUSDT: New peak profit: +6.89%
+2026-02-23 17:04:30,025 - __main__ - INFO - 🎯 BTCUSDT: Trailing stop ACTIVATED at +5.0% (minimum guaranteed)
+2026-02-23 17:04:30,025 - __main__ - INFO - 📈 BTCUSDT: Trailing stop moved up to +6.39% (peak: +6.89%)
+2026-02-23 17:04:30,649 - __main__ - INFO - ✓ Updated stop loss for BTCUSDT to 70533.62 (+6.39%)
+2026-02-23 17:09:31,710 - __main__ - INFO - BTCUSDT: New peak profit: +7.09%
+2026-02-23 17:09:31,710 - __main__ - INFO - 📈 BTCUSDT: Trailing stop moved up to +6.59% (peak: +7.09%)
+2026-02-23 17:09:32,204 - __main__ - ERROR - Error updating trailing stop for BTCUSDT: APIError(code=-4130): An open stop or take profit order with GTE and closePosition in the direction is existing.
+2026-02-23 17:14:33,265 - __main__ - INFO - BTCUSDT: New peak profit: +8.31%
+2026-02-23 17:14:33,266 - __main__ - INFO - 📈 BTCUSDT: Trailing stop moved up to +7.81% (peak: +8.31%)
+2026-02-23 17:14:33,884 - __main__ - ERROR - Error updating trailing stop for BTCUSDT: APIError(code=-4130): An open stop or take profit order with GTE and closePosition in the direction is existing.
+2026-02-23 17:19:34,938 - __main__ - INFO - 🛑 BTCUSDT: Trailing stop hit! PnL: 5.76%, Stop: 7.81%
+2026-02-23 17:19:35,551 - __main__ - INFO - ✓ Position closed: BTCUSDT
+2026-02-23 17:19:35,552 - __main__ - INFO -   P&L: $6.87
+2026-02-23 17:19:35,767 - __main__ - INFO - ✓ Telegram notification sent: profit
+2026-02-23 17:19:35,770 - __main__ - ERROR - Error in main loop: 'BTCUSDT'
+2026-02-23 17:20:37,941 - __main__ - INFO - ✓ TAAPI RSI fetched: 38.20
+2026-02-23 17:20:37,943 - __main__ - INFO - TAAPI RSI: 38.20
+2026-02-23 17:20:38,739 - __main__ - ERROR - Error placing order: APIError(code=-4006): Stop price less than zero.
+2026-02-23 17:25:39,658 - __main__ - INFO - BTCUSDT: New peak profit: +0.76%
+2026-02-23 17:55:45,637 - __main__ - INFO - BTCUSDT: New peak profit: +1.10%
+2026-02-23 18:10:48,580 - __main__ - INFO - BTCUSDT: New peak profit: +1.17%
+2026-02-23 18:15:49,665 - __main__ - INFO - BTCUSDT: New peak profit: +2.82%
+2026-02-23 18:20:50,550 - __main__ - INFO - BTCUSDT: New peak profit: +5.43%
+2026-02-23 18:20:50,550 - __main__ - INFO - 🎯 BTCUSDT: Trailing stop ACTIVATED at +5.0% (minimum guaranteed)
+2026-02-23 18:25:51,581 - __main__ - INFO - BTCUSDT: New peak profit: +5.82%
+2026-02-23 18:30:52,537 - __main__ - INFO - BTCUSDT: New peak profit: +7.21%
+2026-02-23 18:30:52,538 - __main__ - INFO - 📈 BTCUSDT: Trailing stop moved up to +6.71% (peak: +7.21%)
+2026-02-23 18:30:53,154 - __main__ - INFO - ✓ Updated stop loss for BTCUSDT to 69894.8 (+6.71%)
+2026-02-23 18:35:54,217 - __main__ - INFO - BTCUSDT: New peak profit: +7.47%
+2026-02-23 18:35:54,217 - __main__ - INFO - 📈 BTCUSDT: Trailing stop moved up to +6.97% (peak: +7.47%)
+2026-02-23 18:35:54,702 - __main__ - ERROR - Error updating trailing stop for BTCUSDT: APIError(code=-4130): An open stop or take profit order with GTE and closePosition in the direction is existing.
+2026-02-23 18:40:55,684 - __main__ - INFO - BTCUSDT: New peak profit: +8.16%
+2026-02-23 18:40:55,684 - __main__ - INFO - 📈 BTCUSDT: Trailing stop moved up to +7.66% (peak: +8.16%)
+2026-02-23 18:40:56,265 - __main__ - ERROR - Error updating trailing stop for BTCUSDT: APIError(code=-4130): An open stop or take profit order with GTE and closePosition in the direction is existing.
+2026-02-23 18:45:58,065 - __main__ - INFO - 🛑 BTCUSDT: Trailing stop hit! PnL: 7.44%, Stop: 7.66%
+2026-02-23 18:45:58,617 - __main__ - INFO - ✓ Position closed: BTCUSDT
+2026-02-23 18:45:58,617 - __main__ - INFO -   P&L: $9.82
+2026-02-23 18:45:58,760 - __main__ - INFO - ✓ Telegram notification sent: profit
+2026-02-23 18:45:58,761 - __main__ - ERROR - Error in main loop: 'BTCUSDT'
+2026-02-23 18:47:01,083 - __main__ - INFO - ✓ TAAPI RSI fetched: 29.70
+2026-02-23 18:47:01,085 - __main__ - INFO - TAAPI RSI: 29.70
+2026-02-23 18:47:01,862 - __main__ - ERROR - Error placing order: APIError(code=-4006): Stop price less than zero.
+2026-02-23 18:48:34,408 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 18:48:34,409 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 18:48:34,410 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-23 18:48:34,410 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-23 18:48:34,411 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-23 18:48:34,586 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-23 18:48:34,586 - __main__ - INFO - ============================================================
+2026-02-23 18:48:34,586 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 18:48:34,587 - __main__ - INFO - Capital: $1247
+2026-02-23 18:48:34,587 - __main__ - INFO - Max Daily Loss: $124
+2026-02-23 18:48:34,587 - __main__ - INFO - Leverage: 5x
+2026-02-23 18:48:34,587 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 18:48:34,587 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 18:48:34,587 - __main__ - INFO - ============================================================
+2026-02-23 18:53:36,240 - __main__ - INFO - BTCUSDT: New peak profit: +0.02%
+2026-02-23 18:58:29,351 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-23 18:58:29,352 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-23 18:58:29,352 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-23 18:58:29,352 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-23 18:58:29,353 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-23 18:58:29,884 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-23 18:58:29,884 - __main__ - INFO - ============================================================
+2026-02-23 18:58:29,884 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-23 18:58:29,884 - __main__ - INFO - Capital: $3247
+2026-02-23 18:58:29,884 - __main__ - INFO - Max Daily Loss: $324
+2026-02-23 18:58:29,884 - __main__ - INFO - Leverage: 5x
+2026-02-23 18:58:29,884 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-23 18:58:29,885 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-23 18:58:29,885 - __main__ - INFO - ============================================================
+2026-02-23 20:23:48,279 - __main__ - INFO - BTCUSDT: New peak profit: +0.39%
+2026-02-23 20:33:50,091 - __main__ - INFO - BTCUSDT: New peak profit: +0.68%
+2026-02-23 20:38:51,076 - __main__ - INFO - BTCUSDT: New peak profit: +1.64%
+2026-02-23 20:43:52,132 - __main__ - INFO - BTCUSDT: New peak profit: +2.43%
+2026-02-23 21:13:59,007 - __main__ - INFO - BTCUSDT: New peak profit: +4.01%
+2026-02-23 21:29:02,219 - __main__ - INFO - BTCUSDT: New peak profit: +4.04%
+2026-02-24 00:04:38,384 - __main__ - INFO - ✓ Telegram notification sent: daily
+2026-02-24 00:04:38,388 - __main__ - INFO - 📊 Daily Summary: P&L $0.00, Trades: 0
+2026-02-24 02:20:07,186 - __main__ - INFO - BTCUSDT: New peak profit: +5.84%
+2026-02-24 02:20:07,188 - __main__ - INFO - 🎯 BTCUSDT: Trailing stop ACTIVATED at +5.0% (minimum guaranteed)
+2026-02-24 02:25:08,144 - __main__ - INFO - 🛑 BTCUSDT: Trailing stop hit! PnL: 1.58%, Stop: 5.00%
+2026-02-24 02:25:08,656 - __main__ - INFO - ✓ Position closed: BTCUSDT
+2026-02-24 02:25:08,657 - __main__ - INFO -   P&L: $1.88
+2026-02-24 02:25:08,821 - __main__ - INFO - ✓ Telegram notification sent: profit
+2026-02-24 02:25:08,823 - __main__ - ERROR - Error in main loop: 'BTCUSDT'
+2026-02-24 02:26:11,237 - __main__ - INFO - ✓ TAAPI RSI fetched: 34.77
+2026-02-24 02:26:11,240 - __main__ - INFO - TAAPI RSI: 34.77
+2026-02-24 02:26:12,253 - __main__ - ERROR - Error placing order: APIError(code=-4006): Stop price less than zero.
+2026-02-24 02:41:16,039 - __main__ - INFO - BTCUSDT: New peak profit: +1.95%
+2026-02-24 02:56:19,970 - __main__ - INFO - BTCUSDT: New peak profit: +1.98%
+2026-02-24 03:01:20,991 - __main__ - INFO - BTCUSDT: New peak profit: +2.22%
+2026-02-24 03:46:30,216 - __main__ - INFO - BTCUSDT: New peak profit: +2.34%
+2026-02-24 03:56:32,176 - __main__ - INFO - BTCUSDT: New peak profit: +2.47%
+2026-02-24 04:01:33,190 - __main__ - INFO - BTCUSDT: New peak profit: +3.16%
+2026-02-24 04:06:34,040 - __main__ - INFO - BTCUSDT: New peak profit: +5.36%
+2026-02-24 04:06:34,041 - __main__ - INFO - 🎯 BTCUSDT: Trailing stop ACTIVATED at +5.0% (minimum guaranteed)
+2026-02-24 04:11:35,002 - __main__ - INFO - 🛑 BTCUSDT: Trailing stop hit! PnL: 4.94%, Stop: 5.00%
+2026-02-24 04:11:35,475 - __main__ - INFO - ✓ Position closed: BTCUSDT
+2026-02-24 04:11:35,475 - __main__ - INFO -   P&L: $15.90
+2026-02-24 04:11:35,627 - __main__ - INFO - ✓ Telegram notification sent: profit
+2026-02-24 04:11:35,629 - __main__ - ERROR - Error in main loop: 'BTCUSDT'
+2026-02-24 04:12:37,797 - __main__ - INFO - ✓ TAAPI RSI fetched: 29.24
+2026-02-24 04:12:37,799 - __main__ - INFO - TAAPI RSI: 29.24
+2026-02-24 04:12:38,694 - __main__ - ERROR - Error placing order: APIError(code=-4006): Stop price less than zero.
+2026-02-24 04:27:41,562 - __main__ - INFO - BTCUSDT: New peak profit: +0.13%
+2026-02-24 04:37:43,680 - __main__ - INFO - BTCUSDT: New peak profit: +0.55%
+2026-02-24 04:47:45,906 - __main__ - INFO - BTCUSDT: New peak profit: +1.21%
+2026-02-24 04:52:46,958 - __main__ - INFO - BTCUSDT: New peak profit: +1.65%
+2026-02-24 05:07:49,829 - __main__ - INFO - BTCUSDT: New peak profit: +2.97%
+2026-02-24 05:12:51,093 - __main__ - INFO - BTCUSDT: New peak profit: +3.93%
+2026-02-24 05:17:51,923 - __main__ - INFO - BTCUSDT: New peak profit: +6.11%
+2026-02-24 05:17:51,924 - __main__ - INFO - 🎯 BTCUSDT: Trailing stop ACTIVATED at +5.0% (minimum guaranteed)
+2026-02-24 05:17:51,924 - __main__ - INFO - 📈 BTCUSDT: Trailing stop moved up to +5.61% (peak: +6.11%)
+2026-02-24 05:17:52,257 - __main__ - INFO -   Cancelling existing stop orders...
+2026-02-24 05:17:52,532 - __main__ - INFO -   Placing new stop at 67298.4 (+5.61%)...
+2026-02-24 05:17:52,774 - __main__ - INFO - ✓ Successfully updated stop loss for BTCUSDT to 67298.4 (+5.61%)
+2026-02-24 05:22:53,828 - __main__ - INFO - 🛑 BTCUSDT: Trailing stop hit! PnL: 3.18%, Stop: 5.61%
+2026-02-24 05:22:54,340 - __main__ - INFO - ✓ Position closed: BTCUSDT
+2026-02-24 05:22:54,340 - __main__ - INFO -   P&L: $10.13
+2026-02-24 05:22:54,626 - __main__ - INFO - ✓ Telegram notification sent: profit
+2026-02-24 05:22:54,628 - __main__ - ERROR - Error in main loop: 'BTCUSDT'
+2026-02-24 05:23:56,795 - __main__ - INFO - ✓ TAAPI RSI fetched: 26.41
+2026-02-24 05:23:56,797 - __main__ - INFO - TAAPI RSI: 26.41
+2026-02-24 05:23:57,624 - __main__ - ERROR - Error placing order: APIError(code=-4006): Stop price less than zero.
+2026-02-24 05:28:58,679 - __main__ - INFO - BTCUSDT: New peak profit: +1.21%
+2026-02-24 05:33:59,677 - __main__ - INFO - BTCUSDT: New peak profit: +1.79%
+2026-02-24 06:24:09,664 - __main__ - INFO - BTCUSDT: New peak profit: +2.82%
+2026-02-24 06:29:10,673 - __main__ - INFO - BTCUSDT: New peak profit: +4.06%
+2026-02-24 08:08:58,202 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-24 08:08:58,205 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-24 08:08:58,205 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-24 08:08:58,205 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-24 08:08:58,207 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-24 08:08:58,390 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-24 08:08:58,390 - __main__ - INFO - ============================================================
+2026-02-24 08:08:58,391 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-24 08:08:58,391 - __main__ - INFO - Capital: $4000
+2026-02-24 08:08:58,391 - __main__ - INFO - Max Daily Loss: $400
+2026-02-24 08:08:58,391 - __main__ - INFO - Leverage: 5x
+2026-02-24 08:08:58,391 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-24 08:08:58,391 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-24 08:08:58,391 - __main__ - INFO - ============================================================
+2026-02-24 08:08:59,185 - __main__ - INFO - BTCUSDT: New peak profit: +0.93%
+2026-02-24 08:10:48,338 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-24 08:10:48,340 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-24 08:10:48,341 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-24 08:10:48,341 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-24 08:10:48,344 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-24 08:10:48,539 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-24 08:10:48,539 - __main__ - INFO - ============================================================
+2026-02-24 08:10:48,539 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-24 08:10:48,539 - __main__ - INFO - Capital: $4000
+2026-02-24 08:10:48,539 - __main__ - INFO - Max Daily Loss: $400
+2026-02-24 08:10:48,540 - __main__ - INFO - Leverage: 5x
+2026-02-24 08:10:48,540 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-24 08:10:48,540 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-24 08:10:48,540 - __main__ - INFO - ============================================================
+2026-02-24 08:10:48,825 - __main__ - INFO - Max positions (1) reached
+2026-02-24 08:15:49,245 - __main__ - INFO - Max positions (1) reached
+2026-02-24 08:20:49,683 - __main__ - INFO - Max positions (1) reached
+2026-02-24 08:25:50,118 - __main__ - INFO - Max positions (1) reached
+2026-02-24 08:30:50,547 - __main__ - INFO - Max positions (1) reached
+2026-02-24 08:35:50,952 - __main__ - INFO - Max positions (1) reached
+2026-02-24 08:40:51,265 - __main__ - INFO - Max positions (1) reached
+2026-02-24 08:45:51,710 - __main__ - INFO - Max positions (1) reached
+2026-02-24 08:50:52,109 - __main__ - INFO - Max positions (1) reached
+2026-02-24 08:55:52,526 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:00:52,937 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:05:53,296 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:10:53,736 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:15:54,099 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:20:54,533 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:25:54,976 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:30:55,343 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:35:55,788 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:40:56,195 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:45:56,635 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:50:57,050 - __main__ - INFO - Max positions (1) reached
+2026-02-24 09:55:57,397 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:00:57,835 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:05:58,226 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:10:58,650 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:15:58,985 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:20:59,430 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:25:59,867 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:31:00,309 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:36:00,621 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:41:00,988 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:46:01,431 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:51:01,825 - __main__ - INFO - Max positions (1) reached
+2026-02-24 10:56:02,220 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:01:02,662 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:06:03,092 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:11:03,513 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:16:03,818 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:21:04,248 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:26:04,696 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:31:05,113 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:36:05,554 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:41:05,925 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:46:06,388 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:51:06,816 - __main__ - INFO - Max positions (1) reached
+2026-02-24 11:56:07,195 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:01:07,641 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:06:08,014 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:11:08,440 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:16:08,860 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:21:10,275 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:26:10,652 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:31:11,068 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:36:11,507 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:41:11,927 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:46:12,308 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:51:12,739 - __main__ - INFO - Max positions (1) reached
+2026-02-24 12:56:13,152 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:01:13,527 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:06:13,929 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:11:14,299 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:16:14,907 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:21:15,312 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:26:15,728 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:31:16,188 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:36:16,617 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:41:17,040 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:46:17,445 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:51:17,757 - __main__ - INFO - Max positions (1) reached
+2026-02-24 13:56:18,150 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:01:18,599 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:06:19,000 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:11:19,392 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:16:19,778 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:21:20,215 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:26:20,571 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:31:21,073 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:36:21,501 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:41:21,932 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:46:22,291 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:51:22,599 - __main__ - INFO - Max positions (1) reached
+2026-02-24 14:56:23,022 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:01:23,432 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:06:23,855 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:11:24,217 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:16:24,667 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:21:25,161 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:26:25,598 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:31:25,996 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:36:26,463 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:41:27,252 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:46:27,713 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:51:28,021 - __main__ - INFO - Max positions (1) reached
+2026-02-24 15:56:28,482 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:01:28,881 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:06:29,382 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:11:29,853 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:16:30,281 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:21:30,748 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:26:31,092 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:31:31,552 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:36:32,013 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:41:33,397 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:46:33,813 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:51:34,205 - __main__ - INFO - Max positions (1) reached
+2026-02-24 16:56:34,610 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:01:35,056 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:06:35,447 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:11:36,881 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:16:37,282 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:21:37,719 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:26:38,127 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:31:38,552 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:36:38,986 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:41:39,419 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:46:39,852 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:51:40,310 - __main__ - INFO - Max positions (1) reached
+2026-02-24 17:56:40,711 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:01:41,040 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:06:41,470 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:11:41,876 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:16:42,253 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:21:42,680 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:26:43,115 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:31:43,456 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:36:43,887 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:41:44,369 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:46:44,771 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:51:45,206 - __main__ - INFO - Max positions (1) reached
+2026-02-24 18:56:45,652 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:01:46,014 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:06:46,360 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:11:47,656 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:16:48,106 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:21:48,549 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:26:48,996 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:31:49,383 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:36:49,828 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:41:50,217 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:46:50,578 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:51:51,026 - __main__ - INFO - Max positions (1) reached
+2026-02-24 19:56:51,459 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:01:51,870 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:06:52,295 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:11:52,716 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:16:53,113 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:21:53,549 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:26:54,000 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:31:54,416 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:36:54,854 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:41:55,219 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:46:56,625 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:51:57,069 - __main__ - INFO - Max positions (1) reached
+2026-02-24 20:56:57,476 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:01:57,824 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:06:58,273 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:11:58,703 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:16:59,128 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:21:59,564 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:26:59,993 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:32:00,386 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:37:00,725 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:42:01,149 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:47:01,566 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:52:01,998 - __main__ - INFO - Max positions (1) reached
+2026-02-24 21:57:02,445 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:02:02,766 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:07:03,181 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:12:03,592 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:17:04,031 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:22:04,451 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:27:04,817 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:32:05,269 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:37:05,651 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:42:06,098 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:47:06,470 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:52:06,877 - __main__ - INFO - Max positions (1) reached
+2026-02-24 22:57:07,263 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:02:07,711 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:07:08,150 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:12:08,586 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:17:08,988 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:22:09,437 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:27:09,857 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:32:10,264 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:37:10,705 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:42:11,132 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:47:11,514 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:52:11,952 - __main__ - INFO - Max positions (1) reached
+2026-02-24 23:57:12,360 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:00:04,224 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 00:00:04,226 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 00:00:04,226 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 00:00:04,226 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 00:00:04,229 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 00:00:04,375 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 00:00:04,376 - __main__ - INFO - ============================================================
+2026-02-25 00:00:04,376 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 00:00:04,376 - __main__ - INFO - Capital: $4000
+2026-02-25 00:00:04,376 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 00:00:04,376 - __main__ - INFO - Leverage: 5x
+2026-02-25 00:00:04,376 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 00:00:04,376 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 00:00:04,376 - __main__ - INFO - ============================================================
+2026-02-25 00:00:04,725 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:05:05,152 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:06:01,702 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 00:06:01,703 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 00:06:01,703 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 00:06:01,703 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 00:06:01,705 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 00:06:01,852 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 00:06:01,853 - __main__ - INFO - ============================================================
+2026-02-25 00:06:01,853 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 00:06:01,853 - __main__ - INFO - Capital: $4000
+2026-02-25 00:06:01,853 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 00:06:01,853 - __main__ - INFO - Leverage: 5x
+2026-02-25 00:06:01,853 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 00:06:01,853 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 00:06:01,853 - __main__ - INFO - ============================================================
+2026-02-25 00:06:02,130 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:11:04,290 - __main__ - INFO - ✓ TAAPI RSI fetched: 45.27
+2026-02-25 00:11:04,291 - __main__ - INFO - TAAPI RSI: 45.27
+2026-02-25 00:11:05,212 - __main__ - ERROR - Error placing order: APIError(code=-4006): Stop price less than zero.
+2026-02-25 00:16:05,638 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:21:06,058 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:26:06,503 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:31:06,871 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:36:07,201 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:41:07,621 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:46:08,068 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:51:08,489 - __main__ - INFO - Max positions (1) reached
+2026-02-25 00:56:08,927 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:01:09,352 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:06:09,699 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:11:10,146 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:16:10,576 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:21:10,945 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:26:11,383 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:31:11,821 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:36:12,257 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:41:12,679 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:46:13,080 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:51:13,517 - __main__ - INFO - Max positions (1) reached
+2026-02-25 01:56:14,960 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:01:15,352 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:06:15,786 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:11:16,214 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:16:16,595 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:21:16,892 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:26:17,308 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:31:17,744 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:36:18,170 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:41:18,605 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:46:19,053 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:51:19,477 - __main__ - INFO - Max positions (1) reached
+2026-02-25 02:56:19,927 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:01:20,367 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:06:20,807 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:11:21,228 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:16:21,892 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:21:22,294 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:26:22,675 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:31:23,016 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:36:23,394 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:41:23,824 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:46:24,262 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:51:24,667 - __main__ - INFO - Max positions (1) reached
+2026-02-25 03:56:25,095 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:01:25,411 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:06:25,778 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:11:26,221 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:16:26,646 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:21:27,083 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:26:27,465 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:31:27,909 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:36:28,294 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:41:28,724 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:46:29,152 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:51:29,586 - __main__ - INFO - Max positions (1) reached
+2026-02-25 04:56:30,966 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:01:31,393 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:06:31,713 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:11:32,139 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:16:32,574 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:21:32,983 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:26:33,427 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:31:33,811 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:36:34,180 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:41:34,564 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:46:34,926 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:51:35,353 - __main__ - INFO - Max positions (1) reached
+2026-02-25 05:56:35,740 - __main__ - INFO - Max positions (1) reached
+2026-02-25 06:01:36,173 - __main__ - INFO - Max positions (1) reached
+2026-02-25 06:06:36,587 - __main__ - INFO - Max positions (1) reached
+2026-02-25 06:11:36,918 - __main__ - INFO - Max positions (1) reached
+2026-02-25 06:16:37,358 - __main__ - INFO - Max positions (1) reached
+2026-02-25 06:21:37,793 - __main__ - INFO - Max positions (1) reached
+2026-02-25 06:26:38,249 - __main__ - INFO - Max positions (1) reached
+2026-02-25 06:31:41,564 - __main__ - INFO - ✓ TAAPI RSI fetched: 58.74
+2026-02-25 06:31:41,567 - __main__ - INFO - TAAPI RSI: 58.74
+2026-02-25 06:38:14,517 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 06:38:14,519 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 06:38:14,519 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 06:38:14,519 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 06:38:14,522 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 06:38:14,678 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 06:38:14,679 - __main__ - INFO - ============================================================
+2026-02-25 06:38:14,679 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 06:38:14,679 - __main__ - INFO - Capital: $4000
+2026-02-25 06:38:14,679 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 06:38:14,679 - __main__ - INFO - Leverage: 5x
+2026-02-25 06:38:14,679 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 06:38:14,679 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 06:38:14,679 - __main__ - INFO - ============================================================
+2026-02-25 06:40:41,760 - enhanced_trader - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 06:40:41,761 - enhanced_trader - INFO - ✓ Telegram notifications configured
+2026-02-25 06:40:41,761 - enhanced_trader - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 06:40:41,761 - enhanced_trader - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 06:43:16,080 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 06:43:16,082 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 06:43:16,082 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 06:43:16,082 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 06:43:16,084 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 06:43:16,237 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 06:43:16,237 - __main__ - INFO - ============================================================
+2026-02-25 06:43:16,238 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 06:43:16,238 - __main__ - INFO - Capital: $4000
+2026-02-25 06:43:16,238 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 06:43:16,238 - __main__ - INFO - Leverage: 5x
+2026-02-25 06:43:16,238 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 06:43:16,238 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 06:43:16,238 - __main__ - INFO - ============================================================
+2026-02-25 06:43:18,439 - __main__ - INFO - ✓ TAAPI RSI fetched: 53.27
+2026-02-25 06:43:18,442 - __main__ - INFO - TAAPI RSI: 53.27
+2026-02-25 06:43:18,442 - __main__ - INFO - Position sizing: Requested=$2000.00, Max=$2000.00, Final=$2000.00
+2026-02-25 06:48:19,718 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 06:48:19,719 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 06:48:19,720 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 06:48:19,720 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 06:48:19,722 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 06:48:20,130 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 06:48:20,130 - __main__ - INFO - ============================================================
+2026-02-25 06:48:20,130 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 06:48:20,130 - __main__ - INFO - Capital: $4000
+2026-02-25 06:48:20,130 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 06:48:20,130 - __main__ - INFO - Leverage: 5x
+2026-02-25 06:48:20,130 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 06:48:20,131 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 06:48:20,131 - __main__ - INFO - ============================================================
+2026-02-25 06:53:23,225 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 06:53:23,227 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 06:53:23,227 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 06:53:23,227 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 06:53:23,229 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 06:53:23,378 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 06:53:23,378 - __main__ - INFO - ============================================================
+2026-02-25 06:53:23,378 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 06:53:23,378 - __main__ - INFO - Capital: $4000
+2026-02-25 06:53:23,379 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 06:53:23,379 - __main__ - INFO - Leverage: 5x
+2026-02-25 06:53:23,379 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 06:53:23,379 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 06:53:23,379 - __main__ - INFO - ============================================================
+2026-02-25 06:53:25,535 - __main__ - INFO - ✓ TAAPI RSI fetched: 55.34
+2026-02-25 06:53:25,536 - __main__ - INFO - TAAPI RSI: 55.34
+2026-02-25 06:53:25,537 - __main__ - INFO - Position sizing: Requested=$2000.00, Max=$2000.00, Final=$2000.00
+2026-02-25 06:53:28,934 - enhanced_trader - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 06:53:28,935 - enhanced_trader - INFO - ✓ Telegram notifications configured
+2026-02-25 06:53:28,935 - enhanced_trader - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 06:53:28,935 - enhanced_trader - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 06:58:26,748 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 06:58:26,749 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 06:58:26,749 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 06:58:26,749 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 06:58:26,751 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 06:58:26,902 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 06:58:26,902 - __main__ - INFO - ============================================================
+2026-02-25 06:58:26,902 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 06:58:26,902 - __main__ - INFO - Capital: $4000
+2026-02-25 06:58:26,902 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 06:58:26,903 - __main__ - INFO - Leverage: 5x
+2026-02-25 06:58:26,903 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 06:58:26,903 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 06:58:26,903 - __main__ - INFO - ============================================================
+2026-02-25 06:58:27,188 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:03:09,432 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 07:03:09,434 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 07:03:09,434 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 07:03:09,434 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 07:03:09,436 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 07:03:09,607 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 07:03:09,607 - __main__ - INFO - ============================================================
+2026-02-25 07:03:09,607 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 07:03:09,607 - __main__ - INFO - Capital: $4000
+2026-02-25 07:03:09,607 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 07:03:09,607 - __main__ - INFO - Leverage: 5x
+2026-02-25 07:03:09,607 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 07:03:09,608 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 07:03:09,608 - __main__ - INFO - ============================================================
+2026-02-25 07:03:09,891 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:08:10,309 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:13:10,721 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:18:11,158 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:23:11,471 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:28:11,919 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:33:12,332 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:38:12,762 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:43:13,153 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:48:13,481 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:49:16,830 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 07:49:16,831 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 07:49:16,831 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 07:49:16,831 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 07:49:16,833 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 07:49:16,979 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 07:49:16,979 - __main__ - INFO - ============================================================
+2026-02-25 07:49:16,979 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 07:49:16,979 - __main__ - INFO - Capital: $4000
+2026-02-25 07:49:16,979 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 07:49:16,979 - __main__ - INFO - Leverage: 5x
+2026-02-25 07:49:16,979 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 07:49:16,979 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 07:49:16,979 - __main__ - INFO - ============================================================
+2026-02-25 07:49:17,262 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:54:17,700 - __main__ - INFO - Max positions (1) reached
+2026-02-25 07:59:18,089 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:04:18,393 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:09:18,829 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:14:19,249 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:19:19,656 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:24:20,129 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:29:20,570 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:34:20,896 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:39:21,356 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:44:21,797 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:49:22,146 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:54:22,540 - __main__ - INFO - Max positions (1) reached
+2026-02-25 08:59:22,963 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:04:23,353 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:09:23,752 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:14:24,183 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:19:25,553 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:24:25,932 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:29:26,332 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:34:26,769 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:39:27,201 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:44:27,502 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:49:27,937 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:54:28,370 - __main__ - INFO - Max positions (1) reached
+2026-02-25 09:59:28,775 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:04:29,204 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:09:29,639 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:14:30,738 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:19:31,171 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:24:31,516 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:29:32,332 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:34:32,753 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:39:33,169 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:44:34,529 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:49:34,953 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:54:35,361 - __main__ - INFO - Max positions (1) reached
+2026-02-25 10:59:35,737 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:04:36,045 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:09:36,479 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:14:36,823 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:19:37,174 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:24:37,528 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:29:38,005 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:34:38,419 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:39:38,853 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:44:39,314 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:49:39,661 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:54:40,030 - __main__ - INFO - Max positions (1) reached
+2026-02-25 11:59:40,339 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:04:40,730 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:09:41,090 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:14:41,481 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:19:41,854 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:24:42,299 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:29:42,692 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:34:43,081 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:38:39,799 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 12:38:39,801 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 12:38:39,801 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 12:38:39,801 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 12:38:39,803 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 12:38:39,993 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 12:38:39,994 - __main__ - INFO - ============================================================
+2026-02-25 12:38:39,994 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 12:38:39,994 - __main__ - INFO - Capital: $4000
+2026-02-25 12:38:39,994 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 12:38:39,994 - __main__ - INFO - Leverage: 5x
+2026-02-25 12:38:39,994 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 12:38:39,995 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 12:38:39,995 - __main__ - INFO - ============================================================
+2026-02-25 12:38:40,302 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:40:33,398 - __main__ - INFO - Initialized with recvWindow: 10000ms
+2026-02-25 12:40:33,399 - __main__ - INFO - ✓ Telegram notifications configured
+2026-02-25 12:40:33,399 - __main__ - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-02-25 12:40:33,399 - __main__ - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-02-25 12:40:33,400 - __main__ - INFO - ✓ Gordon command handler started
+2026-02-25 12:40:33,619 - __main__ - INFO - ✓ Command handler test message sent
+2026-02-25 12:40:33,619 - __main__ - INFO - ============================================================
+2026-02-25 12:40:33,619 - __main__ - INFO - 🚀 Enhanced Trading Bot Started
+2026-02-25 12:40:33,620 - __main__ - INFO - Capital: $4000
+2026-02-25 12:40:33,620 - __main__ - INFO - Max Daily Loss: $400
+2026-02-25 12:40:33,620 - __main__ - INFO - Leverage: 5x
+2026-02-25 12:40:33,620 - __main__ - INFO - Strategy: Momentum + Funding Arbitrage
+2026-02-25 12:40:33,620 - __main__ - INFO - 🎯 NEW: Dynamic Trailing Stop (Min 5%, trails 0.5% below peak)
+2026-02-25 12:40:33,620 - __main__ - INFO - ============================================================
+2026-02-25 12:40:33,916 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:45:34,350 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:50:34,791 - __main__ - INFO - Max positions (1) reached
+2026-02-25 12:55:35,231 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:00:35,544 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:05:35,876 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:10:36,258 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:15:37,596 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:20:38,183 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:25:38,577 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:30:38,946 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:35:39,326 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:40:39,749 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:45:40,163 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:50:40,641 - __main__ - INFO - Max positions (1) reached
+2026-02-25 13:55:41,085 - __main__ - INFO - Max positions (1) reached
+2026-02-25 14:00:41,584 - __main__ - INFO - Max positions (1) reached
+2026-02-25 14:05:41,985 - __main__ - INFO - Max positions (1) reached
+2026-02-25 14:10:42,435 - __main__ - INFO - Max positions (1) reached
+2026-02-25 14:15:42,831 - __main__ - INFO - Max positions (1) reached
+2026-03-05 21:16:56,828 - enhanced_trader - INFO - Initialized with recvWindow: 10000ms
+2026-03-05 21:16:56,830 - enhanced_trader - INFO - ✓ Telegram notifications configured
+2026-03-05 21:16:56,830 - enhanced_trader - WARNING - ⚠ TAAPI_API_KEY environment variable not set - TAAPI features disabled
+2026-03-05 21:16:56,830 - enhanced_trader - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-03-05 21:16:56,830 - enhanced_trader - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-03-05 21:16:56,831 - enhanced_trader - INFO - Initialized with recvWindow: 10000ms
+2026-03-05 21:16:56,831 - enhanced_trader - INFO - ✓ Telegram notifications configured
+2026-03-05 21:16:56,832 - enhanced_trader - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-03-05 21:16:56,832 - enhanced_trader - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-03-05 21:16:56,832 - enhanced_trader - INFO - Initialized with recvWindow: 10000ms
+2026-03-05 21:16:56,832 - enhanced_trader - INFO - ✓ Telegram notifications configured
+2026-03-05 21:16:56,832 - enhanced_trader - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-03-05 21:16:56,832 - enhanced_trader - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-03-05 21:16:56,832 - enhanced_trader - INFO - ✓ TAAPI RSI fetched: 65.50
+2026-03-05 21:16:56,833 - enhanced_trader - INFO - Initialized with recvWindow: 10000ms
+2026-03-05 21:16:56,833 - enhanced_trader - INFO - ✓ Telegram notifications configured
+2026-03-05 21:16:56,833 - enhanced_trader - WARNING - ⚠ TAAPI_API_KEY environment variable not set - TAAPI features disabled
+2026-03-05 21:16:56,833 - enhanced_trader - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-03-05 21:16:56,833 - enhanced_trader - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days
+2026-03-06 00:06:55,696 - enhanced_trader - INFO - Initialized with recvWindow: 10000ms
+2026-03-06 00:06:55,698 - enhanced_trader - WARNING - ⚠ TELEGRAM_CHAT_ID environment variable not set - notifications disabled
+2026-03-06 00:06:55,698 - enhanced_trader - INFO - ✓ Telegram notifications configured
+2026-03-06 00:06:55,699 - enhanced_trader - WARNING - ⚠ TAAPI_API_KEY environment variable not set - TAAPI features disabled
+2026-03-06 00:06:55,699 - enhanced_trader - INFO - ✓ TAAPI.IO integration configured (FREE PLAN - Evaluation Mode)
+2026-03-06 00:06:55,699 - enhanced_trader - INFO - ⚠ FREE PLAN: Limited Binance data - Monitoring for 3 days

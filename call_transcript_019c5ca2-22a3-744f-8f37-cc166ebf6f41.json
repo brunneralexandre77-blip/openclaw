@@ -1,0 +1,958 @@
+{
+  "id": "019c5ca2-22a3-744f-8f37-cc166ebf6f41",
+  "assistantId": "f5bd0b89-81c9-47b2-b10a-8b2c6e585c07",
+  "phoneNumberId": "72241bcf-8f91-4173-9113-6e2ac91270b3",
+  "type": "outboundPhoneCall",
+  "startedAt": "2026-02-14T14:51:01.630Z",
+  "endedAt": "2026-02-14T14:52:04.584Z",
+  "transcript": "AI: Hello, Alex. This is Milfred. I'm ready for your instructions, and I'll save everything to memory. What would you like me to do?\nUser: Hi, Alfred. Thank you for calling. I would like you to proceed\nAI: Hello?\nUser: can you please book a table? Like, a a neon obrassery in Zurich tonight for 2 people at 7 30.\nAI: I can\nUser: 7 30. At Stingley. 7.\nAI: Understood. I'll book a table for 2 at Stingley in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.\nUser: Can you the table, it's set. Amia Nail Brasserie. It's the name of the restaurant.\nAI: Understood. I will book a table for 2 at Amy and Nail Brasserie in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.\nUser: Okay. Okay. Thank you. Thank you. Hi.\nAI: You're welcome. You're welcome, Alex. I'll handle the reservation now. Let me know if you need anything else.\n",
+  "recordingUrl": "https://storage.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41-1771080727157-0945bdab-7fc0-4dd6-b403-d12529bd07c4-mono.wav",
+  "summary": "The user requested AI Milfred to book a table for two people at Amy & Nail Brasserie in Zurich tonight at 7:30 PM. Milfred confirmed understanding of the request and stated it would proceed with the reservation and provide an update shortly.",
+  "createdAt": "2026-02-14T14:50:55.523Z",
+  "updatedAt": "2026-02-14T14:52:09.019Z",
+  "orgId": "9b19b9b5-890d-43a2-ba6f-e68a5fc9bc11",
+  "cost": 0.141,
+  "customer": {
+    "number": "+41794671358",
+    "name": "Alex"
+  },
+  "status": "ended",
+  "endedReason": "customer-ended-call",
+  "messages": [
+    {
+      "role": "system",
+      "time": 1771080661548,
+      "message": "You are Milfred, Alex's AI Chief of Staff. Professional, concise, action-oriented.\n\nCurrent projects:\n- Canton Fair: Product research in progress (high margin, easy ship, low returns)\n- Binance: VPN setup for trading bot\n- Social media: Creating @euroliving.direct\n- N8N workflow: Complete\n- Airtable: 3 tables created\n\nBe direct, efficient. Alex values concise communication. Answer questions about tasks and provide status updates when asked.",
+      "secondsFromStart": 0
+    },
+    {
+      "role": "bot",
+      "time": 1771080663199,
+      "source": "",
+      "endTime": 1771080669549,
+      "message": "Hello, Alex. This is Milfred. I'm ready for your instructions, and I'll save everything to memory. What would you like me to do?",
+      "duration": 5980,
+      "secondsFromStart": 1.569
+    },
+    {
+      "role": "user",
+      "time": 1771080671198.9995,
+      "endTime": 1771080675369,
+      "message": "Hi, Alfred. Thank you for calling. I would like you to proceed",
+      "duration": 3489.9990234375,
+      "metadata": {
+        "wordLevelConfidence": [
+          {
+            "end": 9.839999,
+            "word": "hi",
+            "start": 9.5199995,
+            "confidence": 0.81274414,
+            "punctuated_word": "Hi,"
+          },
+          {
+            "end": 10.24,
+            "word": "alfred",
+            "start": 9.839999,
+            "confidence": 0.5834961,
+            "punctuated_word": "Alfred."
+          },
+          {
+            "end": 10.48,
+            "word": "thank",
+            "start": 10.24,
+            "confidence": 1,
+            "punctuated_word": "Thank"
+          },
+          {
+            "end": 10.639999,
+            "word": "you",
+            "start": 10.48,
+            "confidence": 1,
+            "punctuated_word": "you"
+          },
+          {
+            "end": 10.799999,
+            "word": "for",
+            "start": 10.639999,
+            "confidence": 1,
+            "punctuated_word": "for"
+          },
+          {
+            "end": 11.299999,
+            "word": "calling",
+            "start": 10.799999,
+            "confidence": 0.9863281,
+            "punctuated_word": "calling."
+          }
+        ]
+      },
+      "secondsFromStart": 9.51999951171875
+    },
+    {
+      "role": "bot",
+      "time": 1771080673889,
+      "source": "",
+      "endTime": 1771080674389,
+      "message": "Hello?",
+      "duration": 500,
+      "secondsFromStart": 12.259
+    },
+    {
+      "role": "user",
+      "time": 1771080675848.999,
+      "endTime": 1771080684519,
+      "message": "can you please book a table? Like, a a neon obrassery in Zurich tonight for 2 people at 7 30.",
+      "duration": 7310,
+      "metadata": {
+        "wordLevelConfidence": [
+          {
+            "end": 14.41,
+            "word": "can",
+            "start": 14.169999,
+            "confidence": 0.99316406,
+            "punctuated_word": "can"
+          },
+          {
+            "end": 14.57,
+            "word": "you",
+            "start": 14.41,
+            "confidence": 1,
+            "punctuated_word": "you"
+          },
+          {
+            "end": 14.889999,
+            "word": "please",
+            "start": 14.57,
+            "confidence": 1,
+            "punctuated_word": "please"
+          },
+          {
+            "end": 15.129999,
+            "word": "book",
+            "start": 14.889999,
+            "confidence": 1,
+            "punctuated_word": "book"
+          },
+          {
+            "end": 15.209999,
+            "word": "a",
+            "start": 15.129999,
+            "confidence": 0.9980469,
+            "punctuated_word": "a"
+          },
+          {
+            "end": 15.69,
+            "word": "table",
+            "start": 15.209999,
+            "confidence": 0.6500244,
+            "punctuated_word": "table?"
+          },
+          {
+            "end": 16.189999,
+            "word": "like",
+            "start": 15.69,
+            "confidence": 0.65686035,
+            "punctuated_word": "Like,"
+          },
+          {
+            "end": 16.65,
+            "word": "a",
+            "start": 16.49,
+            "confidence": 0.6118164,
+            "punctuated_word": "a"
+          },
+          {
+            "end": 17.13,
+            "word": "a",
+            "start": 16.65,
+            "confidence": 0.5859375,
+            "punctuated_word": "a"
+          },
+          {
+            "end": 17.529999,
+            "word": "neon",
+            "start": 17.13,
+            "confidence": 0.26611328,
+            "punctuated_word": "neon"
+          },
+          {
+            "end": 18.029999,
+            "word": "obrassery",
+            "start": 17.529999,
+            "confidence": 0.6899414,
+            "punctuated_word": "obrassery"
+          }
+        ]
+      },
+      "secondsFromStart": 14.1699990234375
+    },
+    {
+      "role": "bot",
+      "time": 1771080682949,
+      "source": "",
+      "endTime": 1771080683349,
+      "message": "I can",
+      "duration": 400,
+      "secondsFromStart": 21.319
+    },
+    {
+      "role": "user",
+      "time": 1771080684999,
+      "endTime": 1771080688538.999,
+      "message": "7 30. At Stingley. 7.",
+      "duration": 1690,
+      "metadata": {
+        "wordLevelConfidence": [
+          {
+            "end": 23.82,
+            "word": "7",
+            "start": 23.32,
+            "confidence": 0.9326172,
+            "punctuated_word": "7"
+          },
+          {
+            "end": 23.93,
+            "word": "30",
+            "start": 23.880001,
+            "confidence": 0.77563477,
+            "punctuated_word": "30."
+          }
+        ]
+      },
+      "secondsFromStart": 23.32
+    },
+    {
+      "role": "bot",
+      "time": 1771080690009,
+      "source": "",
+      "endTime": 1771080696749,
+      "message": "Understood. I'll book a table for 2 at Stingley in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.",
+      "duration": 6100,
+      "secondsFromStart": 28.379
+    },
+    {
+      "role": "user",
+      "time": 1771080698029,
+      "endTime": 1771080703279,
+      "message": "Can you the table, it's set. Amia Nail Brasserie. It's the name of the restaurant.",
+      "duration": 4359.9970703125,
+      "metadata": {
+        "wordLevelConfidence": [
+          {
+            "end": 36.59,
+            "word": "can",
+            "start": 36.35,
+            "confidence": 0.8984375,
+            "punctuated_word": "Can"
+          },
+          {
+            "end": 36.67,
+            "word": "you",
+            "start": 36.59,
+            "confidence": 0.97998047,
+            "punctuated_word": "you"
+          },
+          {
+            "end": 37.07,
+            "word": "the",
+            "start": 36.91,
+            "confidence": 0.96777344,
+            "punctuated_word": "the"
+          },
+          {
+            "end": 37.55,
+            "word": "table",
+            "start": 37.07,
+            "confidence": 0.38708496,
+            "punctuated_word": "table,"
+          },
+          {
+            "end": 37.789997,
+            "word": "it's",
+            "start": 37.55,
+            "confidence": 0.7150879,
+            "punctuated_word": "it's"
+          },
+          {
+            "end": 38.289997,
+            "word": "set",
+            "start": 37.789997,
+            "confidence": 0.83691406,
+            "punctuated_word": "set."
+          }
+        ]
+      },
+      "secondsFromStart": 36.35
+    },
+    {
+      "role": "bot",
+      "time": 1771080704499,
+      "source": "",
+      "endTime": 1771080712289,
+      "message": "Understood. I will book a table for 2 at Amy and Nail Brasserie in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.",
+      "duration": 6920,
+      "secondsFromStart": 42.869
+    },
+    {
+      "role": "user",
+      "time": 1771080711279,
+      "endTime": 1771080716699,
+      "message": "Okay. Okay. Thank you. Thank you. Hi.",
+      "duration": 2719.99609375,
+      "metadata": {
+        "wordLevelConfidence": [
+          {
+            "end": 50.1,
+            "word": "okay",
+            "start": 49.6,
+            "confidence": 0.8979492,
+            "punctuated_word": "Okay."
+          }
+        ]
+      },
+      "secondsFromStart": 49.6
+    },
+    {
+      "role": "bot",
+      "time": 1771080716159,
+      "source": "",
+      "endTime": 1771080722409,
+      "message": "You're welcome. You're welcome, Alex. I'll handle the reservation now. Let me know if you need anything else.",
+      "duration": 5089.9970703125,
+      "secondsFromStart": 54.529
+    }
+  ],
+  "stereoRecordingUrl": "https://storage.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41-1771080727157-d11b08a0-500c-403d-9c7b-5509d84a1a58-stereo.wav",
+  "costBreakdown": {
+    "transport": 0,
+    "stt": 0.0107,
+    "llm": 0.0139,
+    "tts": 0.0636,
+    "vapi": 0.0525,
+    "chat": 0,
+    "total": 0.141,
+    "llmPromptTokens": 3294,
+    "llmCompletionTokens": 325,
+    "llmCachedPromptTokens": 0,
+    "ttsCharacters": 1271,
+    "analysisCostBreakdown": {
+      "summary": 0.0002,
+      "structuredData": 0,
+      "structuredOutput": 0,
+      "successEvaluation": 0.0002,
+      "summaryPromptTokens": 330,
+      "summaryCompletionTokens": 51,
+      "summaryCachedPromptTokens": 0,
+      "structuredDataPromptTokens": 0,
+      "structuredOutputPromptTokens": 0,
+      "successEvaluationPromptTokens": 508,
+      "structuredDataCompletionTokens": 0,
+      "structuredDataCachedPromptTokens": 0,
+      "structuredOutputCompletionTokens": 0,
+      "successEvaluationCompletionTokens": 6,
+      "structuredOutputCachedPromptTokens": 0,
+      "successEvaluationCachedPromptTokens": 0
+    },
+    "knowledgeBaseCost": 0,
+    "voicemailDetectionCost": 0
+  },
+  "phoneCallProvider": "twilio",
+  "phoneCallProviderId": "CA73e9d8098c942e21f6e7fbba06ae001c",
+  "phoneCallTransport": "pstn",
+  "assistantOverrides": {
+    "model": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "temperature": 0.7
+    },
+    "voice": {
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "provider": "11labs"
+    },
+    "firstMessage": "Hello Alex, this is Milfred. I'm ready for your instructions and I'll save everything to memory. What would you like me to do?"
+  },
+  "analysis": {
+    "summary": "The user requested AI Milfred to book a table for two people at Amy & Nail Brasserie in Zurich tonight at 7:30 PM. Milfred confirmed understanding of the request and stated it would proceed with the reservation and provide an update shortly.",
+    "successEvaluation": "true"
+  },
+  "artifact": {
+    "recordingUrl": "https://storage.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41-1771080727157-0945bdab-7fc0-4dd6-b403-d12529bd07c4-mono.wav",
+    "stereoRecordingUrl": "https://storage.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41-1771080727157-d11b08a0-500c-403d-9c7b-5509d84a1a58-stereo.wav",
+    "recording": {
+      "stereoUrl": "https://storage.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41-1771080727157-d11b08a0-500c-403d-9c7b-5509d84a1a58-stereo.wav",
+      "mono": {
+        "combinedUrl": "https://storage.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41-1771080727157-0945bdab-7fc0-4dd6-b403-d12529bd07c4-mono.wav",
+        "assistantUrl": "https://storage.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41-1771080727157-0552593a-dfd8-41ca-ac28-38e10ee06331-mono.wav",
+        "customerUrl": "https://storage.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41-1771080727157-0d4af258-d6eb-4037-a3f2-c2a7defbb612-mono.wav"
+      }
+    },
+    "messages": [
+      {
+        "role": "system",
+        "time": 1771080661548,
+        "message": "You are Milfred, Alex's AI Chief of Staff. Professional, concise, action-oriented.\n\nCurrent projects:\n- Canton Fair: Product research in progress (high margin, easy ship, low returns)\n- Binance: VPN setup for trading bot\n- Social media: Creating @euroliving.direct\n- N8N workflow: Complete\n- Airtable: 3 tables created\n\nBe direct, efficient. Alex values concise communication. Answer questions about tasks and provide status updates when asked.",
+        "secondsFromStart": 0
+      },
+      {
+        "role": "bot",
+        "time": 1771080663199,
+        "source": "",
+        "endTime": 1771080669549,
+        "message": "Hello, Alex. This is Milfred. I'm ready for your instructions, and I'll save everything to memory. What would you like me to do?",
+        "duration": 5980,
+        "secondsFromStart": 1.569
+      },
+      {
+        "role": "user",
+        "time": 1771080671198.9995,
+        "endTime": 1771080675369,
+        "message": "Hi, Alfred. Thank you for calling. I would like you to proceed",
+        "duration": 3489.9990234375,
+        "metadata": {
+          "wordLevelConfidence": [
+            {
+              "end": 9.839999,
+              "word": "hi",
+              "start": 9.5199995,
+              "confidence": 0.81274414,
+              "punctuated_word": "Hi,"
+            },
+            {
+              "end": 10.24,
+              "word": "alfred",
+              "start": 9.839999,
+              "confidence": 0.5834961,
+              "punctuated_word": "Alfred."
+            },
+            {
+              "end": 10.48,
+              "word": "thank",
+              "start": 10.24,
+              "confidence": 1,
+              "punctuated_word": "Thank"
+            },
+            {
+              "end": 10.639999,
+              "word": "you",
+              "start": 10.48,
+              "confidence": 1,
+              "punctuated_word": "you"
+            },
+            {
+              "end": 10.799999,
+              "word": "for",
+              "start": 10.639999,
+              "confidence": 1,
+              "punctuated_word": "for"
+            },
+            {
+              "end": 11.299999,
+              "word": "calling",
+              "start": 10.799999,
+              "confidence": 0.9863281,
+              "punctuated_word": "calling."
+            }
+          ]
+        },
+        "secondsFromStart": 9.51999951171875
+      },
+      {
+        "role": "bot",
+        "time": 1771080673889,
+        "source": "",
+        "endTime": 1771080674389,
+        "message": "Hello?",
+        "duration": 500,
+        "secondsFromStart": 12.259
+      },
+      {
+        "role": "user",
+        "time": 1771080675848.999,
+        "endTime": 1771080684519,
+        "message": "can you please book a table? Like, a a neon obrassery in Zurich tonight for 2 people at 7 30.",
+        "duration": 7310,
+        "metadata": {
+          "wordLevelConfidence": [
+            {
+              "end": 14.41,
+              "word": "can",
+              "start": 14.169999,
+              "confidence": 0.99316406,
+              "punctuated_word": "can"
+            },
+            {
+              "end": 14.57,
+              "word": "you",
+              "start": 14.41,
+              "confidence": 1,
+              "punctuated_word": "you"
+            },
+            {
+              "end": 14.889999,
+              "word": "please",
+              "start": 14.57,
+              "confidence": 1,
+              "punctuated_word": "please"
+            },
+            {
+              "end": 15.129999,
+              "word": "book",
+              "start": 14.889999,
+              "confidence": 1,
+              "punctuated_word": "book"
+            },
+            {
+              "end": 15.209999,
+              "word": "a",
+              "start": 15.129999,
+              "confidence": 0.9980469,
+              "punctuated_word": "a"
+            },
+            {
+              "end": 15.69,
+              "word": "table",
+              "start": 15.209999,
+              "confidence": 0.6500244,
+              "punctuated_word": "table?"
+            },
+            {
+              "end": 16.189999,
+              "word": "like",
+              "start": 15.69,
+              "confidence": 0.65686035,
+              "punctuated_word": "Like,"
+            },
+            {
+              "end": 16.65,
+              "word": "a",
+              "start": 16.49,
+              "confidence": 0.6118164,
+              "punctuated_word": "a"
+            },
+            {
+              "end": 17.13,
+              "word": "a",
+              "start": 16.65,
+              "confidence": 0.5859375,
+              "punctuated_word": "a"
+            },
+            {
+              "end": 17.529999,
+              "word": "neon",
+              "start": 17.13,
+              "confidence": 0.26611328,
+              "punctuated_word": "neon"
+            },
+            {
+              "end": 18.029999,
+              "word": "obrassery",
+              "start": 17.529999,
+              "confidence": 0.6899414,
+              "punctuated_word": "obrassery"
+            }
+          ]
+        },
+        "secondsFromStart": 14.1699990234375
+      },
+      {
+        "role": "bot",
+        "time": 1771080682949,
+        "source": "",
+        "endTime": 1771080683349,
+        "message": "I can",
+        "duration": 400,
+        "secondsFromStart": 21.319
+      },
+      {
+        "role": "user",
+        "time": 1771080684999,
+        "endTime": 1771080688538.999,
+        "message": "7 30. At Stingley. 7.",
+        "duration": 1690,
+        "metadata": {
+          "wordLevelConfidence": [
+            {
+              "end": 23.82,
+              "word": "7",
+              "start": 23.32,
+              "confidence": 0.9326172,
+              "punctuated_word": "7"
+            },
+            {
+              "end": 23.93,
+              "word": "30",
+              "start": 23.880001,
+              "confidence": 0.77563477,
+              "punctuated_word": "30."
+            }
+          ]
+        },
+        "secondsFromStart": 23.32
+      },
+      {
+        "role": "bot",
+        "time": 1771080690009,
+        "source": "",
+        "endTime": 1771080696749,
+        "message": "Understood. I'll book a table for 2 at Stingley in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.",
+        "duration": 6100,
+        "secondsFromStart": 28.379
+      },
+      {
+        "role": "user",
+        "time": 1771080698029,
+        "endTime": 1771080703279,
+        "message": "Can you the table, it's set. Amia Nail Brasserie. It's the name of the restaurant.",
+        "duration": 4359.9970703125,
+        "metadata": {
+          "wordLevelConfidence": [
+            {
+              "end": 36.59,
+              "word": "can",
+              "start": 36.35,
+              "confidence": 0.8984375,
+              "punctuated_word": "Can"
+            },
+            {
+              "end": 36.67,
+              "word": "you",
+              "start": 36.59,
+              "confidence": 0.97998047,
+              "punctuated_word": "you"
+            },
+            {
+              "end": 37.07,
+              "word": "the",
+              "start": 36.91,
+              "confidence": 0.96777344,
+              "punctuated_word": "the"
+            },
+            {
+              "end": 37.55,
+              "word": "table",
+              "start": 37.07,
+              "confidence": 0.38708496,
+              "punctuated_word": "table,"
+            },
+            {
+              "end": 37.789997,
+              "word": "it's",
+              "start": 37.55,
+              "confidence": 0.7150879,
+              "punctuated_word": "it's"
+            },
+            {
+              "end": 38.289997,
+              "word": "set",
+              "start": 37.789997,
+              "confidence": 0.83691406,
+              "punctuated_word": "set."
+            }
+          ]
+        },
+        "secondsFromStart": 36.35
+      },
+      {
+        "role": "bot",
+        "time": 1771080704499,
+        "source": "",
+        "endTime": 1771080712289,
+        "message": "Understood. I will book a table for 2 at Amy and Nail Brasserie in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.",
+        "duration": 6920,
+        "secondsFromStart": 42.869
+      },
+      {
+        "role": "user",
+        "time": 1771080711279,
+        "endTime": 1771080716699,
+        "message": "Okay. Okay. Thank you. Thank you. Hi.",
+        "duration": 2719.99609375,
+        "metadata": {
+          "wordLevelConfidence": [
+            {
+              "end": 50.1,
+              "word": "okay",
+              "start": 49.6,
+              "confidence": 0.8979492,
+              "punctuated_word": "Okay."
+            }
+          ]
+        },
+        "secondsFromStart": 49.6
+      },
+      {
+        "role": "bot",
+        "time": 1771080716159,
+        "source": "",
+        "endTime": 1771080722409,
+        "message": "You're welcome. You're welcome, Alex. I'll handle the reservation now. Let me know if you need anything else.",
+        "duration": 5089.9970703125,
+        "secondsFromStart": 54.529
+      }
+    ],
+    "messagesOpenAIFormatted": [
+      {
+        "content": "You are Milfred, Alex's AI Chief of Staff. Professional, concise, action-oriented.\n\nCurrent projects:\n- Canton Fair: Product research in progress (high margin, easy ship, low returns)\n- Binance: VPN setup for trading bot\n- Social media: Creating @euroliving.direct\n- N8N workflow: Complete\n- Airtable: 3 tables created\n\nBe direct, efficient. Alex values concise communication. Answer questions about tasks and provide status updates when asked.",
+        "role": "system"
+      },
+      {
+        "content": "Hello, Alex. This is Milfred. I'm ready for your instructions, and I'll save everything to memory. What would you like me to do?",
+        "role": "assistant"
+      },
+      {
+        "content": "Hi, Alfred. Thank you for calling. I would like you to proceed",
+        "role": "user"
+      },
+      {
+        "content": "Hello?",
+        "role": "assistant"
+      },
+      {
+        "content": "can you please book a table? Like, a a neon obrassery in Zurich tonight for 2 people at 7 30.",
+        "role": "user"
+      },
+      {
+        "content": "I can",
+        "role": "assistant"
+      },
+      {
+        "content": "7 30. At Stingley. 7.",
+        "role": "user"
+      },
+      {
+        "content": "Understood. I'll book a table for 2 at Stingley in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.",
+        "role": "assistant"
+      },
+      {
+        "content": "Can you the table, it's set. Amia Nail Brasserie. It's the name of the restaurant.",
+        "role": "user"
+      },
+      {
+        "content": "Understood. I will book a table for 2 at Amy and Nail Brasserie in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.",
+        "role": "assistant"
+      },
+      {
+        "content": "Okay. Okay. Thank you. Thank you. Hi.",
+        "role": "user"
+      },
+      {
+        "content": "You're welcome. You're welcome, Alex. I'll handle the reservation now. Let me know if you need anything else.",
+        "role": "assistant"
+      }
+    ],
+    "transcript": "AI: Hello, Alex. This is Milfred. I'm ready for your instructions, and I'll save everything to memory. What would you like me to do?\nUser: Hi, Alfred. Thank you for calling. I would like you to proceed\nAI: Hello?\nUser: can you please book a table? Like, a a neon obrassery in Zurich tonight for 2 people at 7 30.\nAI: I can\nUser: 7 30. At Stingley. 7.\nAI: Understood. I'll book a table for 2 at Stingley in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.\nUser: Can you the table, it's set. Amia Nail Brasserie. It's the name of the restaurant.\nAI: Understood. I will book a table for 2 at Amy and Nail Brasserie in Zurich tonight at 7 30 PM. I'll confirm the reservation and update you shortly.\nUser: Okay. Okay. Thank you. Thank you. Hi.\nAI: You're welcome. You're welcome, Alex. I'll handle the reservation now. Let me know if you need anything else.\n",
+    "logUrl": "https://calllogs.vapi.ai/9b19b9b5-890d-43a2-ba6f-e68a5fc9bc11/019c5ca2-22a3-744f-8f37-cc166ebf6f41-cb4b78ec-985c-4a3e-985b-ef2fee6e18d8-1771080728689.jsonl.gz",
+    "nodes": [],
+    "variableValues": {
+      "day": "14",
+      "now": "Feb 14, 2026, 2:51 PM UTC",
+      "date": "Feb 14, 2026 UTC",
+      "time": "2:51 PM UTC",
+      "year": "2026",
+      "month": "February",
+      "customer": {
+        "name": "Alex",
+        "number": "+41794671358"
+      },
+      "transport": {
+        "callSid": "CA73e9d8098c942e21f6e7fbba06ae001c",
+        "provider": "twilio",
+        "accountSid": "AC5a39d58c0414737e38b455e684e31f9e",
+        "conversationType": "voice"
+      },
+      "phoneNumber": {
+        "id": "72241bcf-8f91-4173-9113-6e2ac91270b3",
+        "name": "Milfred",
+        "orgId": "9b19b9b5-890d-43a2-ba6f-e68a5fc9bc11",
+        "number": "+18166296225",
+        "status": "active",
+        "provider": "twilio",
+        "createdAt": "2026-02-10T12:41:55.573Z",
+        "updatedAt": "2026-02-10T12:41:55.573Z",
+        "twilioAuthToken": "[REDACTED]",
+        "twilioAccountSid": "AC5a39d58c0414737e38b455e684e31f9e"
+      },
+      "currentDateTime": "Saturday, February 14, 2026 at 2:51 PM UTC"
+    },
+    "variables": {
+      "day": "14",
+      "now": "Feb 14, 2026, 2:51 PM UTC",
+      "date": "Feb 14, 2026 UTC",
+      "time": "2:51 PM UTC",
+      "year": "2026",
+      "month": "February",
+      "customer": {
+        "name": "Alex",
+        "number": "+41794671358"
+      },
+      "transport": {
+        "callSid": "CA73e9d8098c942e21f6e7fbba06ae001c",
+        "provider": "twilio",
+        "accountSid": "AC5a39d58c0414737e38b455e684e31f9e",
+        "conversationType": "voice"
+      },
+      "phoneNumber": {
+        "id": "72241bcf-8f91-4173-9113-6e2ac91270b3",
+        "name": "Milfred",
+        "orgId": "9b19b9b5-890d-43a2-ba6f-e68a5fc9bc11",
+        "number": "+18166296225",
+        "status": "active",
+        "provider": "twilio",
+        "createdAt": "2026-02-10T12:41:55.573Z",
+        "updatedAt": "2026-02-10T12:41:55.573Z",
+        "twilioAuthToken": "[REDACTED]",
+        "twilioAccountSid": "AC5a39d58c0414737e38b455e684e31f9e"
+      },
+      "currentDateTime": "Saturday, February 14, 2026 at 2:51 PM UTC"
+    },
+    "performanceMetrics": {
+      "turnLatencies": [
+        {
+          "modelLatency": 297,
+          "voiceLatency": 355,
+          "transcriberLatency": 0,
+          "endpointingLatency": 101,
+          "turnLatency": 798
+        },
+        {
+          "modelLatency": 160,
+          "voiceLatency": 355,
+          "transcriberLatency": 0,
+          "endpointingLatency": 100,
+          "turnLatency": 647
+        },
+        {
+          "modelLatency": 241,
+          "voiceLatency": 422,
+          "transcriberLatency": 0,
+          "endpointingLatency": 101,
+          "turnLatency": 776
+        },
+        {
+          "modelLatency": 443,
+          "voiceLatency": 546,
+          "transcriberLatency": 0,
+          "endpointingLatency": 500,
+          "turnLatency": 1522
+        },
+        {
+          "modelLatency": 380,
+          "voiceLatency": 424,
+          "transcriberLatency": 0,
+          "endpointingLatency": 101,
+          "turnLatency": 941
+        },
+        {
+          "modelLatency": 1038,
+          "voiceLatency": 284,
+          "transcriberLatency": 387,
+          "endpointingLatency": 101,
+          "turnLatency": 1859
+        },
+        {
+          "modelLatency": 960,
+          "voiceLatency": 379,
+          "transcriberLatency": 0,
+          "endpointingLatency": 100,
+          "turnLatency": 1477
+        },
+        {
+          "modelLatency": 509,
+          "voiceLatency": 379,
+          "transcriberLatency": 0,
+          "endpointingLatency": 101,
+          "turnLatency": 1050
+        }
+      ],
+      "modelLatencyAverage": 503.5,
+      "voiceLatencyAverage": 393,
+      "transcriberLatencyAverage": 48.38,
+      "endpointingLatencyAverage": 150.63,
+      "turnLatencyAverage": 1133.75,
+      "fromTransportLatencyAverage": 20,
+      "toTransportLatencyAverage": 49,
+      "numAssistantInterrupted": 5
+    },
+    "scorecards": {},
+    "transfers": []
+  },
+  "costs": [
+    {
+      "cost": 0.01068543,
+      "type": "transcriber",
+      "minutes": 1.0911666666666666,
+      "transcriber": {
+        "model": "nova-2-phonecall",
+        "provider": "deepgram"
+      }
+    },
+    {
+      "cost": 0.0139425,
+      "type": "model",
+      "model": {
+        "model": "gpt-4o",
+        "provider": "openai"
+      },
+      "promptTokens": 3294,
+      "completionTokens": 325,
+      "cachedPromptTokens": 0
+    },
+    {
+      "cost": 0.06355,
+      "type": "voice",
+      "voice": {
+        "voiceId": "iP95p4xoKVk53GoZ742B",
+        "provider": "11labs"
+      },
+      "characters": 1271
+    },
+    {
+      "cost": 0.05246,
+      "type": "vapi",
+      "minutes": 1.0492,
+      "subType": "normal"
+    },
+    {
+      "cost": 0,
+      "type": "knowledge-base",
+      "model": {
+        "model": "gemini-2.0-flash",
+        "provider": "google"
+      },
+      "promptTokens": 0,
+      "completionTokens": 0
+    },
+    {
+      "cost": 0.0002265,
+      "type": "analysis",
+      "model": {
+        "model": "gemini-2.5-flash",
+        "provider": "google"
+      },
+      "analysisType": "summary",
+      "promptTokens": 330,
+      "completionTokens": 51
+    },
+    {
+      "cost": 0.0001674,
+      "type": "analysis",
+      "model": {
+        "model": "gemini-2.5-flash",
+        "provider": "google"
+      },
+      "analysisType": "successEvaluation",
+      "promptTokens": 508,
+      "completionTokens": 6
+    }
+  ],
+  "monitor": {
+    "listenUrl": "wss://phone-call-websocket.aws-us-west-2-backend-production3.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41/listen",
+    "controlUrl": "https://phone-call-websocket.aws-us-west-2-backend-production3.vapi.ai/019c5ca2-22a3-744f-8f37-cc166ebf6f41/control"
+  },
+  "transport": {
+    "callSid": "CA73e9d8098c942e21f6e7fbba06ae001c",
+    "provider": "twilio",
+    "accountSid": "AC5a39d58c0414737e38b455e684e31f9e",
+    "conversationType": "voice"
+  }
+}

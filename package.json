@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@coinbase/coinbase-sdk": "^0.25.0",
+    "binance-api-node": "^0.13.6",
+    "coinbase-advanced-node": "^4.1.0",
+    "elevenlabs-node": "^2.0.3",
+    "express": "^5.2.1",
+    "imap": "^0.8.19",
+    "mailparser": "^3.9.3",
+    "nodemailer": "^8.0.0",
+    "socket.io": "^4.8.3",
+    "twilio": "^5.12.1",
+    "ws": "^8.19.0"
+  }
+}

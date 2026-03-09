@@ -1,0 +1,222 @@
+[
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/jB5F5x5ufLyxFS9P7Le5H6cpg6XZ3Pfps9qB0TlAsZK7bTQsA/out-0.png",
+    "prompt": "MYLARA wet hair, tiny bikini, water dripping down body, beach sunset, sensual pose, looking at camera, photorealistic, 8k"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~8s.",
+    "prompt": "MYLARA topless, covering with hands, beach sunset, silhouette, sensual shadows, artistic nude, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/uVpI7128TL69NdgjL27G9FEHHDasCEhjlXhEl1gLNpIpbCiF/out-0.png",
+    "prompt": "MYLARA micro bikini, lying on stomach, arching back, poolside, sun-kissed skin, seductive pose, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/7wYsVnVpklJWO9FX5C5Bmq6X29NMQX3yPUtigkxTAZkubCiF/out-0.png",
+    "prompt": "MYLARA sheer wet t-shirt, nipples visible, beach waves, see-through, sensual, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/2G11Z3wFzOoZMpJ2i4mrkeWf9GUmEP4NwGzwRZPFtf9iemgYB/out-0.png",
+    "prompt": "MYLARA thong bikini, turning around, looking back at camera, beach sunset, provocative pose, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA topless sunbathing, lying on back, covering breasts with hands, tanning oil, glistening skin, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/CTM4hivrEUZ5JlbeeHGaq5N1WJhTWvdga2wnGc6je6aBgTQsA/out-0.png",
+    "prompt": "MYLARA wet bikini, coming out of pool, water dripping, see-through fabric, nipples visible, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/Cs3RFYK0KFLwKxLmi9YCq2DUjvoN3zpHc274uRpDuPCGcCiF/out-0.png",
+    "prompt": "MYLARA barely-there bikini, provocative pose, beach alone, intimate moment, sensual lighting, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~7s.",
+    "prompt": "MYLARA lace lingerie, lying on bed, arching back, bedroom eyes, intimate lighting, boudoir photography, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA sheer bodysuit, nipples visible through fabric, sitting on edge of bed, sensual pose, soft lighting, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~4s.",
+    "prompt": "MYLARA topless, covering breasts with hands, looking at camera, boudoir style, intimate, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA silk robe, open, revealing lingerie, bedroom setting, seductive pose, morning light, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~3s.",
+    "prompt": "MYLARA black lace lingerie, kneeling on bed, provocative pose, bedroom boudoir, intimate atmosphere, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/b69u9ACwL2LWOJt86OVNQ7ePCK18YwoLeQufKg2Q94hGkTQsA/out-0.png",
+    "prompt": "MYLARA wet hair, towel dropping, just showered, steamy bathroom, sensual, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~3s.",
+    "prompt": "MYLARA fishnet bodysuit, sheer, body visible, artistic boudoir, dramatic lighting, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA red lingerie, lying on silk sheets, seductive pose, romantic lighting, intimate portrait, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~3s.",
+    "prompt": "MYLARA topless, side pose, covering with arm, shadows, artistic nude, elegant, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/69YI9xHyvB7FM1fZm3jOfpKzT6AfbJo4DUojlCKemYagMngYB/out-0.png",
+    "prompt": "MYLARA see-through nightgown, backlit, silhouette, body contours visible, sensual morning, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~3s.",
+    "prompt": "MYLARA sports bra, sweat glistening, post-workout, gym mirror selfie, toned abs, fit physique, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/QIphgR9fJgzqKCXwTVYbRolnTMCiE8eN77p0FpbgKmgrzJIWA/out-0.png",
+    "prompt": "MYLARA tight yoga pants, bent over, stretching, gym setting, athletic body, provocative angle, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~3s.",
+    "prompt": "MYLARA sports bra and shorts, sweaty, heavy breathing, after workout, fit body, glistening skin, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/JfnmYotLM32OTqWoVe9ZC3ZmDSWh54Mp30TLvvm4wEzP0JIWA/out-0.png",
+    "prompt": "MYLARA workout clothes, wet with sweat, see-through sports bra, nipples visible, intense workout, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~2s.",
+    "prompt": "MYLARA gym leggings, squats, from behind, athletic curves, fitness model, provocative pose, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/WVnlD7q3hWYnDVSTCWQiY4FWgs9o9KlLss5sOggkJktMdCiF/out-0.png",
+    "prompt": "MYLARA crop top, lifting weights, sweat dripping, toned muscles, strong and sexy, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~7s.",
+    "prompt": "MYLARA bodycon dress, very tight, curves emphasized, night out, club lighting, seductive, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/7KqO27eyrV2EZqF9vrTezSqQ7zMxhEA4LT1ewOTFsfuUVngYB/out-0.png",
+    "prompt": "MYLARA backless dress, no bra, side boob visible, red carpet, glamorous, provocative, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~8s.",
+    "prompt": "MYLARA sheer dress, nipples visible, high fashion, see-through, artistic, runway style, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/3WNJNH66JUrJNZZcQgthShtwjlPEvDfU6Y97izSFuO576EELA/out-0.png",
+    "prompt": "MYLARA mini skirt, bending over, legs, provocative pose, street fashion, sexy, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~7s.",
+    "prompt": "MYLARA wet white dress, see-through, nipples visible, rain, sensual, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/PWWWoE1Fmip7LJJxkutfOSw4cHwtKN3U5oOEs954XoiN7EELA/out-0.png",
+    "prompt": "MYLARA plunging neckline, deep cleavage, evening gown, sophisticated sexy, red carpet, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~5s.",
+    "prompt": "MYLARA leather pants, tight, curves, crop top, midriff showing, edgy sexy, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/gcoAYxZZOfyuXaFUXepdnJF2k8xaCv4LTzAeeVOzmGF9bngYB/out-0.png",
+    "prompt": "MYLARA wet t-shirt contest style, white shirt, water, see-through, nipples visible, playful sexy, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~5s.",
+    "prompt": "MYLARA shower, water running down body, steam, wet hair, silhouette, sensual, back view, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/lqx4DuFgzf11MihfYrL7rJSwjVoR1XeHgJP8kreQd2HbeOBxC/out-0.png",
+    "prompt": "MYLARA bubble bath, covered in foam, bare shoulders, seductive eyes, bathroom, intimate, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/Y3pOObWGyexXbi87e6dZ2vLF0dBxM8xct5cgmX3zZLw83JIWA/out-0.png",
+    "prompt": "MYLARA hot tub, steam rising, bikini, wet skin, night time, romantic lighting, sensual, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA shower, washing hair, water cascading, naked silhouette, steamy, artistic, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA milk bath, flowers floating, bare skin visible, soft lighting, intimate portrait, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/zlg2QeWKVR15ISkOENEe2hPRTWWiNlS2P8fvBlb7KUyejngYB/out-0.png",
+    "prompt": "MYLARA outdoor shower, tropical, water dripping, bikini, wet look, vacation vibes, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/NVOYAfceKFvt30tOErXi8j86k6ALXIvsq6UDvoK9JQaV5JIWA/out-0.png",
+    "prompt": "MYLARA club dress, very short, dancing, nightlife, party girl, provocative pose, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/UHa35uXAf8xRBaSoX2SwLa4qCgdzmLW7BJ7G7bToVKl18EELA/out-0.png",
+    "prompt": "MYLARA lingerie top, sheer, club outfit, night out, seductive, fashion forward, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/k8Q3gLvIvgYfca1DaUlQDJeO3iRvPgy7XwElxaHmTMTB6JIWA/out-0.png",
+    "prompt": "MYLARA after party, disheveled hair, smudged makeup, intimate moment, morning after vibe, photorealistic"
+  },
+  {
+    "success": false,
+    "error": "ReplicateError Details:\nstatus: 429\ndetail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~10s.",
+    "prompt": "MYLARA VIP section, bottle service, short dress, sitting provocatively, nightlife elite, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/C9aEp6fwqa30eUfax9tWZnmOMWbqOiOANrxIuyL4yl5g1TQsA/out-0.png",
+    "prompt": "MYLARA rooftop party, sunset, bikini top, short shorts, summer vibes, sexy casual, photorealistic"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/YbagP0A5H06FMlphGTh5M3sTdvw6DPqAU3m8X2ARJpAyeEELA/out-0.png",
+    "prompt": "MYLARA hotel bar, stranger encounter, mysterious, seductive eyes, intimate lighting, photorealistic"
+  }
+]

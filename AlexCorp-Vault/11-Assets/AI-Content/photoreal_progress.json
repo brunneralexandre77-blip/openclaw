@@ -1,0 +1,36 @@
+[
+  {
+    "success": true,
+    "name": "iPhone_candid",
+    "url": "https://replicate.delivery/xezq/nfmxrpLK9CwSXiZW0qHC6jLHoBLIyzfjwBtfEyesfkAvtdBxC/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/11_Replicate_Photoreal/MYLARA_iPhone_candid_20260216_131125.png",
+    "prompt": "MYLARA at beach club, candid iPhone photo, slight motion blur, natural skin texture with pores, messy wind-blown hair, candid laugh, other people in background, sunset lighting with lens flare, photorealistic, 8k, shot on iPhone 15 Pro, unposed moment"
+  },
+  {
+    "success": true,
+    "name": "professional_photo",
+    "url": "https://replicate.delivery/xezq/KrIwxIaSjnopBRZBi9mwzJFMj5uq8vrih5qnWMevRaGE3FELA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/11_Replicate_Photoreal/MYLARA_professional_photo_20260216_131152.png",
+    "prompt": "professional photography of MYLARA, Canon EOS R5, 85mm lens, f/1.8, natural lighting, golden hour, shallow depth of field, bokeh background, realistic skin tones, detailed skin texture, professional model, fashion photography, photorealistic, 8k"
+  },
+  {
+    "success": true,
+    "name": "paparazzi",
+    "url": "https://replicate.delivery/xezq/zfMtSoPTtlU6TKPJsEcsXMXAOQREKJYxhcICxEtU9bejuLIWA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/11_Replicate_Photoreal/MYLARA_paparazzi_20260216_131219.png",
+    "prompt": "paparazzi photo of MYLARA leaving beach club, caught off guard, candid walking pose, motion blur, grainy photo quality, zoom lens, distant shot, surrounded by people, chaotic background, realistic candid moment, iPhone zoom, photorealistic"
+  },
+  {
+    "success": true,
+    "name": "vacation_snap",
+    "url": "https://replicate.delivery/xezq/iPfVOPDPbVwfoU8oCKKy0VeSrnGcLYGbf74euPpzQDA23dBxC/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/11_Replicate_Photoreal/MYLARA_vacation_snap_20260216_131247.png",
+    "prompt": "group vacation photo with MYLARA at resort pool, iPhone selfie, friends in frame, candid pose, natural lighting, pool water reflections, background vacationers, fun casual moment, photorealistic, Instagram photo, 8k"
+  },
+  {
+    "success": false,
+    "name": "lifestyle_editorial",
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA lifestyle editorial, natural morning light, bedroom window light, messy bed hair, minimal makeup, raw skin texture, freckles visible, realistic body proportions, documentary style photography, intimate moment, photorealistic, 8k"
+  }
+]

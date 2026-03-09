@@ -1,0 +1,92 @@
+# Alex Corp - Model Routing Configuration
+# Optimized for cost savings using local models
+
+model_routing:
+  # Primary model for complex tasks
+  default: moonshot/kimi-k2.5
+  
+  # Local models for cost savings
+  local_models:
+    qwen2.5: ollama/qwen2.5:14b
+    llama3.1: ollama/llama3.1:8b
+  
+  # Routing rules - what tasks go to which model
+  routing:
+    # High priority - use Kimi K2.5
+    trading_analysis:
+      model: moonshot/kimi-k2.5
+      reason: "Complex reasoning required"
+    
+    phone_calls:
+      model: moonshot/kimi-k2.5
+      reason: "Quality and speed critical"
+    
+    security_audits:
+      model: moonshot/kimi-k2.5
+      reason: "High stakes decisions"
+    
+    agent_orchestration:
+      model: moonshot/kimi-k2.5
+      reason: "Complex multi-step reasoning"
+    
+    # Medium priority - use Qwen 2.5 14B
+    heartbeat_checks:
+      model: ollama/qwen2.5:14b
+      reason: "Routine checks, cost saving"
+      estimated_savings: "$15-20/month"
+    
+    simple_qa:
+      model: ollama/qwen2.5:14b
+      reason: "Factual queries, no complex reasoning"
+      estimated_savings: "$10-15/month"
+    
+    code_review_simple:
+      model: ollama/qwen2.5:14b
+      reason: "14B parameters sufficient for basic review"
+      estimated_savings: "$5-10/month"
+    
+    document_search:
+      model: ollama/qwen2.5:14b
+      reason: "Local embeddings + Qwen for context"
+      estimated_savings: "$5/month"
+    
+    data_extraction:
+      model: ollama/qwen2.5:14b
+      reason: "Structured data tasks"
+      estimated_savings: "$3-5/month"
+    
+    # Low priority - use Llama 3.1 8B
+    embeddings:
+      model: ollama/llama3.1:8b
+      reason: "Embedding generation only"
+      estimated_savings: "$5/month"
+    
+    text_formatting:
+      model: ollama/llama3.1:8b
+      reason: "Simple text operations"
+      estimated_savings: "$2-3/month"
+
+# Estimated total monthly savings: $45-63
+# Current monthly cost: ~$50-80
+# With routing: ~$15-25 (70% reduction)
+
+performance_settings:
+  qwen2.5:
+    context_window: 32768
+    temperature: 0.7
+    max_tokens: 2048
+    
+  llama3.1:
+    context_window: 8192
+    temperature: 0.7
+    max_tokens: 1024
+
+fallback_rules:
+  # If local model fails, fall back to Kimi
+  on_error: moonshot/kimi-k2.5
+  
+  # If response quality is poor, retry with Kimi
+  quality_check: enabled
+  
+  # Timeout for local models (seconds)
+  timeout: 30

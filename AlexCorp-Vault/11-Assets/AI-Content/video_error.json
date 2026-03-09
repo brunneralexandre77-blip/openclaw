@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "ReplicateError Details:\ntitle: Input validation failed\nstatus: 422\ndetail: - input: input_image is required\n",
+  "source_image": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/12_Original_Filter_More/MYLARA_ORIGINAL_01_20260216_134604.png",
+  "timestamp": "2026-02-16T14:11:50.736613"
+}

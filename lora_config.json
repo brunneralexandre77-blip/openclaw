@@ -1,0 +1,8 @@
+{
+  "model": "brunneralexandre77-blip/mylara",
+  "version": "ff8321990794df0fc8d1fbf3887d2bba2bd9e508801e205f12d7587b6ce57876",
+  "trigger_word": "MYLARA",
+  "status": "active",
+  "test_image": "[<replicate.helpers.FileOutput object at 0x1099b4fd0>]",
+  "cost_per_image": "~$0.03"
+}

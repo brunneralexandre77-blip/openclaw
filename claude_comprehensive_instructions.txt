@@ -1,0 +1,197 @@
+CLAUDE INSTRUCTIONS - March 9, 2026 (Evening Tasks)
+
+TASK 1: ADD DELETE BUTTON FOR PROJECTS
+======================================
+CURRENT STATE:
+- Can create new projects (working)
+- CANNOT delete existing projects
+- Need delete button on each project row
+
+IMPLEMENTATION:
+1. Add Delete Button to Project Row
+   - Location: Each project in Projects list
+   - Position: Right side, Actions column
+   - Style: Red danger button with trash icon or "Delete" text
+   - Always visible (not hidden in dropdown)
+
+2. Delete Confirmation Dialog
+   - Title: "Delete Project?"
+   - Message: "This will delete 'Project Name' and all its tasks. This cannot be undone."
+   - Buttons: [Cancel] [Delete]
+   - Use modal (not browser confirm)
+
+3. API Integration
+   - Call DELETE /api/projects/{project_id}
+   - On success: Remove from list, show "Project deleted" toast
+   - On error: Show error message
+   - Show loading state during delete
+
+4. Visual Feedback
+   - Loading spinner while deleting
+   - Animate removal from list
+   - Toast notification: "Project deleted successfully"
+
+TEST:
+- Create test project
+- Click delete button
+- Confirm in dialog
+- Verify removed from list
+- Verify API returns 200
+
+
+TASK 2: HAWK AGENT - FIX APPEARANCE
+====================================
+CURRENT STATE:
+- Hawk appears in Skills (wrong)
+- Hawk should appear in Agents only
+- Hawk needs proper agent configuration
+
+FIXES NEEDED:
+1. Remove Hawk from Skills Panel
+   - Already done - verify removed
+
+2. Ensure Hawk in API Agents Endpoint
+   - Check data_sources.py has Hawk
+   - Verify: {id: "hawk", name: "Hawk", role: "Code Reviewer", emoji: "🦅"}
+   - Restart API server if needed
+
+3. Dashboard Agent Display
+   - Hawk should appear on AI → Agents page
+   - Show in org chart
+   - Display: 🦅 Hawk - Code Reviewer
+
+4. Agent Identity Files (verify exist)
+   - /Users/milfred/.openclaw/agents/hawk/IDENTITY.md
+   - /Users/milfred/.openclaw/agents/hawk/SOUL.md
+
+VERIFY:
+- Log in to dashboard
+- Go to AI → Agents
+- See Hawk in agent list
+- NOT in Skills panel
+
+
+TASK 3: HAWK OFFICE SPACE
+==========================
+CONCEPT: Digital workspace for Hawk agent
+
+IMPLEMENTATION:
+1. Create Hawk Workspace Directory
+   mkdir -p /Users/milfred/.openclaw/agents/hawk/workspace
+   mkdir -p /Users/milfred/.openclaw/agents/hawk/logs
+   mkdir -p /Users/milfred/.openclaw/agents/hawk/reviews
+
+2. Create Workspace Files
+   - README.md: Hawk's purpose and workflow
+   - review-checklist.md: Code review criteria
+   - template.md: Review output template
+
+3. Dashboard Integration
+   - Add "Hawk's Office" section in Agent Management
+   - Show: Pending reviews, completed reviews, statistics
+   - Quick access to Hawk's workspace
+
+4. Review Queue System
+   - Queue file: reviews/pending.json
+   - Completed: reviews/completed/
+   - Template for review reports
+
+DIRECTORY STRUCTURE:
+/Users/milfred/.openclaw/agents/hawk/
+├── IDENTITY.md
+├── SOUL.md
+├── workspace/
+│   ├── README.md
+│   ├── review-checklist.md
+│   └── template.md
+├── logs/
+│   └── activity.log
+└── reviews/
+    ├── pending/
+    └── completed/
+
+
+TASK 4: LEVERAGE RTK AND RALPH
+==============================
+RTK (TOKEN OPTIMIZER):
+- Already installed: /opt/homebrew/bin/rtk
+- Usage: Prefix commands with 'rtk'
+- Example: rtk git status, rtk cargo test
+- Saves 60-90% tokens
+
+RALPH (AUTONOMOUS LOOP):
+- Installed: ~/.local/bin/ralph
+- Per-project setup required
+- Enables continuous autonomous development
+
+IMPLEMENTATION:
+1. Brief Claude on RTK
+   - Use 'rtk' prefix for all CLI commands
+   - Example: rtk npm install, rtk git diff
+   - Check savings: rtk gain
+
+2. Set Up Ralph for Dashboard Project
+   cd /Users/milfred/nougat-website
+   ralph-setup nouga-website
+   
+   This creates:
+   - .ralph/PROMPT.md
+   - .ralphrc config
+   - .ralph/logs/
+
+3. Configure Ralph
+   Edit .ralph/PROMPT.md:
+   - Add project requirements
+   - Define success criteria
+   - Set constraints
+
+4. Run Ralph Loop (when needed)
+   ralph_loop.sh
+   - Runs Claude continuously
+   - Intelligent exit detection
+   - Auto-stops if stuck
+
+5. Integration with Workflow
+   - Use RTK for all CLI commands
+   - Use Ralph for autonomous tasks
+   - Monitor token savings
+
+USAGE EXAMPLE:
+# With RTK (saves tokens)
+rtk git status
+rtk cargo test
+rtk npm install
+
+# With Ralph (autonomous)
+cd /Users/milfred/nougat-website
+ralph_loop.sh
+
+
+COMPLETION CHECKLIST:
+====================
+Task 1 (Delete Button):
+[ ] Delete button visible on each project
+[ ] Confirmation modal works
+[ ] API call succeeds
+[ ] Project removed from list
+[ ] Toast notification shown
+
+Task 2 (Hawk Agent):
+[ ] Hawk removed from Skills
+[ ] Hawk appears in Agents
+[ ] API has Hawk configured
+[ ] Identity files exist
+
+Task 3 (Hawk Office):
+[ ] Workspace directory created
+[ ] README and templates created
+[ ] Dashboard section added
+[ ] Review queue system ready
+
+Task 4 (RTK + Ralph):
+[ ] Claude briefed on RTK usage
+[ ] Ralph set up for project
+[ ] PROMPT.md configured
+[ ] Both tools integrated
+
+Complete all tasks. Test thoroughly. Report back.

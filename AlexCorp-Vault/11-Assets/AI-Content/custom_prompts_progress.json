@@ -1,0 +1,29 @@
+[
+  {
+    "success": false,
+    "name": "Pool_Bikini_Candid",
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA, 25 years old, light skin with natural texture, slim-curvy body, long blonde hair damp and loose. Casual phone photo taken by her partner during the day. She is standing at the pool edge wearing a high-cut bikini bottom and a minimal bikini top. She is mid-movement, adjusting the bikini strap, body slightly turned, sunlight creating strong highlights and shadows. Natural posture, youthful but clearly adult sensuality, spontaneous and real. vertical 9:16, photorealistic, 8k, hyper realistic award winning picture"
+  },
+  {
+    "success": true,
+    "name": "Tank_Top_Denim",
+    "url": "https://replicate.delivery/xezq/igp40femFgt6tE4vllGQfDlLF2adIvZO7iasw3pyqxLZf2gYB/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/15_Custom_Prompts/MYLARA_CUSTOM_02_Tank_Top_Denim_20260216_153005.png",
+    "prompt": "MYLARA captured in a candid moment confidently looking at the viewer. She has a charismatic appearance. Long blonde hair, She's wearing a very loose white tank top that has a very low plunging neckline, while short denim shorts show off her natural beauty and confident demeanor, slight smile, High dynamic range, vivid, rich details, clear shadows and highlights, realistic, intense, enhanced contrast, extremely intricate details. realistic. The image is rendered in an incredibly detailed, ultra-high-resolution cinematic style. Filmed in 8K UHD with HDR color depth, sharp focus, and superb lighting. The artwork features highly detailed textures and exquisite facial features. Digital painting style with rich colors and dramatic yet elegant composition. Masterpiece quality, best quality, ultra-realistic, hyper realistic award winning picture"
+  },
+  {
+    "success": true,
+    "name": "Annie_Leibovitz_Style",
+    "url": "https://replicate.delivery/xezq/tYKfySyBXD3BEKzNg4E9pC7dWYC6JmIvivoe9gzhhYAEwNIWA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/15_Custom_Prompts/MYLARA_CUSTOM_03_Annie_Leibovitz_Style_20260216_153029.png",
+    "prompt": "MYLARA, cinematic portrait photograph with soft natural lighting, realistic colors, and a slightly moody atmosphere. Shallow depth of field with a blurred background, subtle film-like grain, and a focus on texture and details in fabric and skin. Composition centered and balanced, with an elegant yet subtly provocative allure that emphasizes sensuality without being explicit. Natural curves. Inspired by the portrait style of Annie Leibovitz. No black vignetting on the image. hyper realistic award winning picture, photorealistic, 8k"
+  },
+  {
+    "success": true,
+    "name": "Fashion_Editorial_Bedroom",
+    "url": "https://replicate.delivery/xezq/DOKTfLp02u2ALqSqUH5NMnMpjLfVLPIzOWGcdOcXN4e6gbQsA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/15_Custom_Prompts/MYLARA_CUSTOM_04_Fashion_Editorial_Bedroom_20260216_153054.png",
+    "prompt": "MYLARA, cinematic fashion portrait, wearing elegant silk nightwear. The subject is posed with composed elegance, photographed in a styled bedroom featuring luxury white linens and soft morning light. The atmosphere is intimate, blending retro glamour with contemporary photography aesthetics. Natural window light, and carefully staged composition. Ultra-detailed, high-resolution, fashion editorial style. hyper realistic award winning picture, photorealistic, 8k"
+  }
+]

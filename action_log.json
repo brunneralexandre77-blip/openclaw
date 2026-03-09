@@ -1,0 +1,46 @@
+{
+  "entries": [
+    {
+      "timestamp": "2026-02-14T15:59:01.353237",
+      "call_id": "019c5ca2-22a3-744f-8f37-cc166ebf6f41",
+      "actions": [
+        {
+          "type": "restaurant_booking",
+          "description": "Book table at Amy and Nail Brasserie for 2 people at 2 ",
+          "details": {
+            "restaurant": "Amy and Nail Brasserie",
+            "time": "2 ",
+            "people": "2",
+            "date": "tonight"
+          },
+          "status": "pending",
+          "priority": "high"
+        },
+        {
+          "type": "call",
+          "description": "Detected call request in transcript",
+          "details": {
+            "keywords_found": [
+              "call"
+            ]
+          },
+          "status": "pending",
+          "priority": "medium"
+        },
+        {
+          "type": "update",
+          "description": "Detected update request in transcript",
+          "details": {
+            "keywords_found": [
+              "update"
+            ]
+          },
+          "status": "pending",
+          "priority": "medium"
+        }
+      ],
+      "transcript_preview": "AI: Hello, Alex. This is Milfred. I'm ready for your instructions, and I'll save everything to memory. What would you like me to do?\nUser: Hi, Alfred. Thank you for calling. I would like you to procee...",
+      "status": "logged"
+    }
+  ]
+}{"timestamp": "2026-02-14T16:22:06.971649", "call_id": "019c5cb9-6767-7fff-a95b-9ede2943867f", "actions": [{"type": "update_config", "description": "Change initial wait from 1.5s to 2 seconds", "priority": "high"}, {"type": "update_config", "description": "Fix interrupting - wait 1.5s after Alex finishes before responding", "priority": "high"}, {"type": "fix_workflow", "description": "Make post-call workflow run automatically", "priority": "high"}], "status": "processed"}

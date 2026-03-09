@@ -1,0 +1,114 @@
+{
+  "trade_id": "gordon_trade_20250225_001100",
+  "timestamp": "2026-02-25T00:11:00Z",
+  "symbol": "BTCUSDT",
+  "side": "SHORT",
+  "entry_price": 63863.90,
+  "exit_price": null,
+  "position_size_btc": 0.063,
+  "position_size_usd": 4023.42,
+  "leverage": 5,
+  "margin_used": 804.68,
+  "realized_pnl": -84.28,
+  "pnl_percentage": -10.47,
+  "status": "CLOSED_BY_USER",
+  "hold_duration_minutes": null,
+  "exit_reason": "MANUAL_CLOSE",
+  
+  "market_conditions": {
+    "price_at_entry": 63863.90,
+    "ema_20": 64237.49,
+    "ema_50": 64237.49,
+    "rsi_15m": 45.0,
+    "funding_rate": 0.0012,
+    "momentum_15m": -0.35,
+    "trend_1h": "BEARISH",
+    "trend_4h": "BULLISH",
+    "volume_24h": "NORMAL",
+    "time_of_day": "00:11",
+    "liquidity": "LOW"
+  },
+  
+  "signal_analysis": {
+    "signal_triggered": "SHORT",
+    "signal_conditions_met": {
+      "price_below_ema": true,
+      "recent_decline": true,
+      "funding_positive": true,
+      "momentum_negative": true
+    },
+    "signal_valid_at_entry": true,
+    "signal_failed_reason": "FALSE_BREAKDOWN"
+  },
+  
+  "lessons_learned": [
+    {
+      "lesson_id": 1,
+      "category": "MARKET_STRUCTURE",
+      "insight": "Price was in overall uptrend from $62,400 low. Shorting in uptrend is counter-trend and risky.",
+      "priority": "HIGH",
+      "action": "Check 24h trend before counter-trend trades. If price up >5% from 24h low, avoid shorts."
+    },
+    {
+      "lesson_id": 2,
+      "category": "FALSE_BREAKDOWN",
+      "insight": "Price dipped below EMA but immediately recovered. This was a fake-out, not real breakdown.",
+      "priority": "HIGH", 
+      "action": "Wait for 2-3 candles confirmation below support before entering. One candle dip is not enough."
+    },
+    {
+      "lesson_id": 3,
+      "category": "TIME_OF_DAY",
+      "insight": "Entry at 00:11 AM - low liquidity period. Whipsaw price action common at night.",
+      "priority": "MEDIUM",
+      "action": "Avoid entries between 00:00-02:00 UTC unless strong confirmation. Low liquidity = false signals."
+    },
+    {
+      "lesson_id": 4,
+      "category": "POSITION_SIZE",
+      "insight": "Position was $4,023 (100% capital) instead of $2,000 (50%). Loss was 2x larger than planned.",
+      "priority": "CRITICAL",
+      "action": "CODE BUG - Fixed. Now max position is 50% of capital as intended."
+    },
+    {
+      "lesson_id": 5,
+      "category": "STOP_LOSS",
+      "insight": "Emergency stop at -8% did not trigger. Loss reached -10.5% before manual close.",
+      "priority": "CRITICAL",
+      "action": "CODE BUG - Fixed. P&L calculation was wrong. Now uses correct formula with proper leverage accounting."
+    },
+    {
+      "lesson_id": 6,
+      "category": "TREND_ALIGNMENT",
+      "insight": "4-hour trend was BULLISH but 1-hour showed bearish. Higher timeframe trend should dominate.",
+      "priority": "HIGH",
+      "action": "Only take counter-trend trades if BOTH 1H and 4H align bearish. Mixed signals = no trade."
+    }
+  ],
+  
+  "pattern_detected": {
+    "pattern_name": "FALSE_BREAKDOWN_NIGHT_WHIPSOW",
+    "pattern_description": "Price dips below support during low liquidity, triggers short signals, then reverses sharply",
+    "frequency": 1,
+    "success_rate": 0,
+    "avoid_in_future": true
+  },
+  
+  "improvement_actions": [
+    "Add 24h trend check - avoid shorts if up >5% from low",
+    "Add confirmation delay - require 2-3 candles below support",
+    "Add time filter - avoid 00:00-02:00 UTC entries",
+    "Fix position sizing bug - max 50% capital",
+    "Fix P&L calculation - correct leverage accounting",
+    "Add timeframe alignment check - both 1H and 4H must agree"
+  ],
+  
+  "similar_trades_history": [
+    {
+      "trade_date": "2026-02-24",
+      "pattern": "False breakdown at night",
+      "result": "LOSS",
+      "lesson": "Same pattern - should have learned"
+    }
+  ]
+}

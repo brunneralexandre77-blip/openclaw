@@ -1,0 +1,66 @@
+ALEX CORP - FOLDER STRUCTURE
+==============================
+
+📁 AlexCorp/
+│
+├── 📁 AI_Content/                    ← All AI-generated content
+│   ├── 📁 Images/
+│   │   ├── 📁 01_Base_Persona/       ← Your Lara Croft references
+│   │   │   └── 🖼️ generated_persona_1.jpg
+│   │   │   └── 🖼️ leo_image_1.jpg
+│   │   │   └── 🖼️ leo_image_2.jpg
+│   │   ├── 📁 02_Beach_Summer/       ← Beach/swimwear photos
+│   │   ├── 📁 03_Gym_Fitness/        ← Workout photos
+│   │   ├── 📁 04_Casual_Lifestyle/   ← Coffee shop, daily life
+│   │   ├── 📁 05_Professional/       ← Business attire
+│   │   ├── 📁 06_Night_Out/          ← Evening events
+│   │   └── 📁 07_Selected_For_Posting/ ← Final social media images
+│   ├── 📁 Prompts/                   ← All AI prompts used
+│   └── 📁 Videos/                    ← HeyGen videos
+│
+├── 📁 Business/                      ← Operations
+│   ├── 📁 Trading/                   ← Binance, reports
+│   ├── 📁 Contracts/                 ← Agreements
+│   └── 📁 Invoices/                  ← Billing
+│
+├── 📁 Agents/                        ← My configurations
+│   ├── 📁 Configs/                   ← Settings
+│   ├── 📁 Scripts/                   ← Automation
+│   │   └── 📄 show_models.sh         ← Run to see AI models
+│   └── 📁 Logs/                      ← Execution history
+│
+├── 📁 Memory/                        ← Continuity
+│   ├── 📁 Daily_Logs/                ← What happened each day
+│   ├── 📁 Long_Term/                 ← Important facts
+│   └── 📁 Action_Items/              ← Pending tasks
+│
+├── 📁 Credentials/                   ← API keys (secured)
+│
+├── 📁 Projects/                      ← Major initiatives
+│   ├── 📁 Active/                    ← Current
+│   ├── 📁 Completed/                 ← Done
+│   └── 📁 Archive/                   ← Old
+│
+└── 📄 README.md                      ← This guide
+
+==============================
+QUICK ACCESS COMMANDS:
+==============================
+
+# View AI models on your Mac:
+bash /Users/milfred/AlexCorp/Agents/Scripts/show_models.sh
+
+# See folder structure:
+tree /Users/milfred/AlexCorp -L 2
+
+# Find any file:
+find /Users/milfred/AlexCorp -name "*keyword*"
+
+==============================
+AI MODELS STATUS:
+==============================
+✅ Qwen 2.5 14B  (9.0 GB)  - Ready
+✅ Llama 3.1 8B  (4.9 GB)  - Ready
+✅ Kimi K2.5     (Cloud)   - Default
+
+==============================

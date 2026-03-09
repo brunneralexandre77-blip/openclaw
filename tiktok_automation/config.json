@@ -1,0 +1,25 @@
+{
+  "account": {
+    "current_username": "Alfred",
+    "target_username": "lara_livingthedream",
+    "login_method": "google_sso",
+    "email": "millyfredagent@gmail.com",
+    "username_change_date": "2026-02-25"
+  },
+  "automation": {
+    "status": "pending_first_login",
+    "content_source": "MYLARA image generation + Kling AI video",
+    "posting_schedule": "daily_11am_7pm",
+    "hashtag_strategy": "MYLARA + fashion + lifestyle + trending"
+  },
+  "reminders": [
+    {
+      "date": "2026-02-25",
+      "action": "Change TikTok username from Alfred to lara_livingthedream"
+    },
+    {
+      "date": "2026-02-19",
+      "action": "First MYLARA TikTok post"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "name": "Post-Call Processor - Vapi to OpenClaw",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "vapi-call-completed",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-vapi",
+      "name": "Vapi Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [250, 300],
+      "webhookId": "vapi-call-completed"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Extract call data from webhook\nconst callData = $input.first().json.body;\n\nreturn {\n  json: {\n    call_id: callData.call_id || callData.id,\n    transcript: callData.transcript || '',\n    status: callData.status,\n    duration: callData.duration,\n    customer: callData.customer,\n    timestamp: new Date().toISOString()\n  }\n};"
+      },
+      "id": "extract-data",
+      "name": "Extract Call Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Screen transcript for action items\nconst transcript = $input.first().json.transcript.toLowerCase();\nconst actions = [];\n\nconst keywords = {\n  'booking': ['book', 'reservation', 'table', 'reserve'],\n  'call': ['call', 'phone', 'contact'],\n  'email': ['email', 'send', 'write'],\n  'schedule': ['schedule', 'remind', 'set up'],\n  'purchase': ['buy', 'purchase', 'order'],\n  'research': ['find', 'search', 'look up'],\n  'create': ['create', 'make', 'build'],\n  'update_config': ['change', 'update', 'fix', 'adjust', 'setting']\n};\n\nfor (const [type, words] of Object.entries(keywords)) {\n  if (words.some(w => transcript.includes(w))) {\n    actions.push({\n      type,\n      description: `Detected ${type} request in transcript`,\n      priority: type === 'booking' ? 'high' : 'medium'\n    });\n  }\n}\n\nreturn {\n  json: {\n    actions,\n    action_count: actions.length\n  }\n};"
+      },
+      "id": "screen-actions",
+      "name": "Screen for Actions",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [650, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Prepare memory save data\nconst callData = $items('Extract Call Data')[0].json;\nconst actions = $items('Screen for Actions')[0].json.actions;\n\nconst memoryEntry = {\n  content: `Phone Call Transcript\\nCall ID: ${callData.call_id}\\nTime: ${callData.timestamp}\\nDuration: ${callData.duration}s\\n\\nTRANSCRIPT:\\n${callData.transcript}\\n\\nACTIONS DETECTED: ${actions.length}`,\n  agent_id: 'milfred',\n  category: 'decision',\n  importance: 10\n};\n\nreturn { json: memoryEntry };"
+      },
+      "id": "prepare-memory",
+      "name": "Prepare Memory Entry",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [850, 200]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:39217/api/memory/store",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "contentType": "json",
+        "body": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "save-memory",
+      "name": "Save to Memory",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [1050, 200]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Prepare Telegram notification\nconst callData = $items('Extract Call Data')[0].json;\nconst actions = $items('Screen for Actions')[0].json.actions;\n\nlet message = `📞 Call Processed\\n\\n` +\n  `Call ID: ${callData.call_id}\\n` +\n  `Duration: ${callData.duration}s\\n` +\n  `Actions: ${actions.length}\\n\\n` +\n  `Detected Actions:\\n`;\n\nactions.forEach((a, i) => {\n  message += `${i+1}. ${a.type} (${a.priority})\\n`;\n});\n\nreturn { json: { message, chat_id: '874099087' } };"
+      },
+      "id": "prepare-notification",
+      "name": "Prepare Telegram Msg",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [850, 400]
+    },
+    {
+      "parameters": {
+        "chatId": "874099087",
+        "text": "={{ $json.message }}",
+        "additionalFields": {}
+      },
+      "id": "send-telegram",
+      "name": "Send Telegram Notification",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.1,
+      "position": [1050, 400],
+      "credentials": {
+        "telegramApi": {
+          "id": "YOUR_TELEGRAM_CREDENTIAL_ID",
+          "name": "Telegram Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "respond-webhook",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1250, 300]
+    }
+  ],
+  "connections": {
+    "Vapi Webhook": {
+      "main": [
+        [
+          {
+            "node": "Extract Call Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Call Data": {
+      "main": [
+        [
+          {
+            "node": "Screen for Actions",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Screen for Actions": {
+      "main": [
+        [
+          {
+            "node": "Prepare Memory Entry",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Prepare Telegram Msg",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Memory Entry": {
+      "main": [
+        [
+          {
+            "node": "Save to Memory",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Telegram Msg": {
+      "main": [
+        [
+          {
+            "node": "Send Telegram Notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save to Memory": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Telegram Notification": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": [
+    {
+      "name": "Alex Corp",
+      "id": "alex-corp-tag"
+    },
+    {
+      "name": "Phone",
+      "id": "phone-tag"
+    }
+  ]
+}

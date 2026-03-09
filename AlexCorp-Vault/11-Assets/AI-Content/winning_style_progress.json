@@ -1,0 +1,31 @@
+[
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/ODoHb6eRfZnZ20OPI0KNOZl2ILpqUGkyIvnfoaMvkV4ZlYQsA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/13_Winning_Style_More/MYLARA_WIN_01_20260216_135052.png",
+    "prompt": "MYLARA bodycon dress, very tight black dress, curves emphasized, rooftop bar, city skyline view, evening lights, sophisticated sexy, photorealistic, 8k"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/8vasASFvZq6UAZbeL2fob4HI9UZJflfzZkWFrv0yJ44OMxgYB/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/13_Winning_Style_More/MYLARA_WIN_02_20260216_135116.png",
+    "prompt": "MYLARA silk robe, morning sunlight through window, bedroom, natural light, sensual but elegant, photorealistic, 8k, daylight"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/Ttn31uHORbaHBdC1PkY9OWifyyvBHDbarp6e4Y5yl94bTMIWA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/13_Winning_Style_More/MYLARA_WIN_03_20260216_135139.png",
+    "prompt": "MYLARA athletic wear, yoga pants, gym mirror selfie, bright gym lighting, fit body, confident pose, photorealistic, 8k"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/mkultPPEJPq4A1IAN8nnTIGULLAvX4k1hKNOMBUOAuR8EDiF/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/13_Winning_Style_More/MYLARA_WIN_04_20260216_135201.png",
+    "prompt": "MYLARA cocktail dress, tight red dress, hotel lobby, afternoon light, luxury setting, elegant pose, photorealistic, 8k, daylight"
+  },
+  {
+    "success": false,
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA lace lingerie, white set, bright bedroom, morning sun, sitting on bed, natural lighting, photorealistic, 8k, daylight"
+  }
+]

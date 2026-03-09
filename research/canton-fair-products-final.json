@@ -1,0 +1,194 @@
+{
+  "research_date": "2026-02-11T07:29:37.286745",
+  "criteria": {
+    "shipping": "Not bulky (under 10kg, compact)",
+    "margin": "Very high (70%+ preferred, 50% minimum)",
+    "returns": "Low return rate (durable, simple, clear value)",
+    "trending": "Currently trending in Europe"
+  },
+  "all_products": [
+    {
+      "name": "LED Strip Lights (Smart/RGB)",
+      "category": "Smart Home / Lighting",
+      "wholesale_price": "$3-8",
+      "retail_price_eu": "\u20ac25-60",
+      "margin": "75-85%",
+      "weight": "0.3-0.8kg",
+      "trending": "Very High - Home decor, gaming setups, TikTok viral",
+      "return_rate": "Low (5-8%) - Simple, durable",
+      "target": "Millennials/Gen-Z 20-40, gamers, home decor enthusiasts",
+      "ad_angle": "Transform any room in 5 minutes",
+      "competition": "High but differentiate with smart features",
+      "why_now": "Gaming/streaming setup trend, smart home adoption",
+      "score": 95
+    },
+    {
+      "name": "Pet Hair Remover (Reusable)",
+      "category": "Pet Products",
+      "wholesale_price": "$2-5",
+      "retail_price_eu": "\u20ac15-30",
+      "margin": "70-80%",
+      "weight": "0.2-0.4kg",
+      "trending": "High - Pet ownership boom in EU",
+      "return_rate": "Very Low (3-5%) - Simple mechanical, no batteries",
+      "target": "Pet owners 25-55, especially cat/dog owners",
+      "ad_angle": "Stop wasting money on lint rollers",
+      "competition": "Medium - viral product but proven",
+      "why_now": "Post-pandemic pet ownership surge, sustainability trend",
+      "score": 92
+    },
+    {
+      "name": "Smart Plant Growing System",
+      "category": "Home & Garden",
+      "wholesale_price": "$15-30",
+      "retail_price_eu": "\u20ac80-150",
+      "margin": "70-75%",
+      "weight": "2-3kg",
+      "trending": "High - Urban gardening, sustainability",
+      "return_rate": "Low (6-8%) - Tech but simple",
+      "target": "Urban dwellers 25-45, sustainability-focused",
+      "ad_angle": "Fresh herbs year-round, no garden needed",
+      "competition": "Medium - Growing category",
+      "why_now": "Food security awareness, urban living, tech + sustainability",
+      "score": 90
+    },
+    {
+      "name": "Reusable Makeup Remover Pads",
+      "category": "Beauty/Eco",
+      "wholesale_price": "$1-3",
+      "retail_price_eu": "\u20ac12-25",
+      "margin": "75-85%",
+      "weight": "0.1kg",
+      "trending": "High - Sustainability, zero waste",
+      "return_rate": "Very Low (3-5%) - Simple fabric",
+      "target": "Women 20-45, eco-conscious",
+      "ad_angle": "Save money & planet - washable 1000+ times",
+      "competition": "Medium - Growing niche",
+      "why_now": "Zero waste movement, beauty + sustainability crossover",
+      "score": 89
+    },
+    {
+      "name": "Portable Infrared Sauna Blanket",
+      "category": "Wellness",
+      "wholesale_price": "$40-80",
+      "retail_price_eu": "\u20ac200-400",
+      "margin": "60-70%",
+      "weight": "3-5kg",
+      "trending": "Very High - Wellness, detox trends",
+      "return_rate": "Medium-Low (8-12%) - Some quality issues",
+      "target": "Health-conscious 30-50, wellness enthusiasts",
+      "ad_angle": "Spa-quality detox at home",
+      "competition": "Low-Medium - Emerging category",
+      "why_now": "Wellness boom, home spa trend, influencer marketing",
+      "score": 88
+    },
+    {
+      "name": "Silicone Stretch Lids (Food Storage)",
+      "category": "Kitchen/Eco",
+      "wholesale_price": "$1-3",
+      "retail_price_eu": "\u20ac10-20",
+      "margin": "75-85%",
+      "weight": "0.3kg",
+      "trending": "Medium-High - Plastic reduction",
+      "return_rate": "Very Low (2-4%) - Durable silicone",
+      "target": "Home cooks 25-60, eco-conscious",
+      "ad_angle": "Stop buying plastic wrap forever",
+      "competition": "Low-Medium - Underrated product",
+      "why_now": "Plastic ban movement, food waste awareness",
+      "score": 87
+    },
+    {
+      "name": "Heated Clothing (Vests/Gloves)",
+      "category": "Fashion/Tech",
+      "wholesale_price": "$8-20",
+      "retail_price_eu": "\u20ac40-90",
+      "margin": "65-75%",
+      "weight": "0.5-1kg",
+      "trending": "High - Energy crisis awareness",
+      "return_rate": "Medium (10-15%) - Electronics, sizing",
+      "target": "Outdoor enthusiasts, elderly, energy-conscious",
+      "ad_angle": "Heat yourself, not the room - save \u20ac100s",
+      "competition": "Low-Medium - Emerging",
+      "why_now": "Energy costs, outdoor activities boom, practical tech",
+      "score": 86
+    },
+    {
+      "name": "Phone Grip/Stand (PopSocket style)",
+      "category": "Phone Accessories",
+      "wholesale_price": "$0.50-2",
+      "retail_price_eu": "\u20ac8-15",
+      "margin": "80-90%",
+      "weight": "0.05kg",
+      "trending": "Medium-High - Evergreen + new designs",
+      "return_rate": "Very Low (2-4%) - Simple, sticky",
+      "target": "All smartphone users 15-45",
+      "ad_angle": "Never drop your phone again",
+      "competition": "Very High - need unique designs",
+      "why_now": "Constant phone upgrades, personalization trend",
+      "score": 85
+    },
+    {
+      "name": "Portable Blender (USB Rechargeable)",
+      "category": "Kitchen/Fitness",
+      "wholesale_price": "$8-15",
+      "retail_price_eu": "\u20ac30-50",
+      "margin": "60-70%",
+      "weight": "0.6kg",
+      "trending": "High - Fitness, smoothies, on-the-go",
+      "return_rate": "Medium (12-15%) - Motor issues",
+      "target": "Fitness enthusiasts 20-40, professionals",
+      "ad_angle": "Fresh smoothies anywhere - gym, office, travel",
+      "competition": "Medium-High - Proven category",
+      "why_now": "Fitness trend, busy lifestyles, health consciousness",
+      "score": 84
+    },
+    {
+      "name": "Car Phone Mount (Magnetic)",
+      "category": "Car Accessories",
+      "wholesale_price": "$2-5",
+      "retail_price_eu": "\u20ac15-30",
+      "margin": "70-80%",
+      "weight": "0.2kg",
+      "trending": "Medium-High - Navigation, safety laws",
+      "return_rate": "Low (5-7%) - Simple magnetic",
+      "target": "All drivers 20-60",
+      "ad_angle": "One-hand mounting, safer driving",
+      "competition": "High - need differentiation",
+      "why_now": "Phone navigation standard, hands-free laws",
+      "score": 83
+    }
+  ],
+  "recommendations": [
+    {
+      "product": "LED Strip Lights (Smart/RGB)",
+      "budget": "$150",
+      "why": "Highest score, very high margin, viral potential, visual content",
+      "expected_cpl": "$2-4"
+    },
+    {
+      "product": "Portable Infrared Sauna Blanket",
+      "budget": "$125",
+      "why": "High margin, trending hard, sustainability + tech appeal",
+      "expected_cpl": "$3-5"
+    },
+    {
+      "product": "Pet Hair Remover (Reusable)",
+      "budget": "$100",
+      "why": "Low return rate, proven viral product, huge pet owner market",
+      "expected_cpl": "$2-3"
+    },
+    {
+      "product": "Heated Clothing (Vests/Gloves)",
+      "budget": "$75",
+      "why": "Sustainability trend, very high margin, low returns",
+      "expected_cpl": "$2-4"
+    },
+    {
+      "product": "Car Phone Mount (Magnetic)",
+      "budget": "$50",
+      "why": "Underrated product, eco trend, practical solution",
+      "expected_cpl": "$2-3"
+    }
+  ],
+  "total_budget": 500
+}

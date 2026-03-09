@@ -1,0 +1,37 @@
+Delete Project Button - Implementation Instructions
+
+PROBLEM:
+- Can create new projects (working)
+- CANNOT delete existing projects
+- Need delete button on each project row
+
+IMPLEMENTATION:
+
+1. Add Delete Button
+   - Location: Each project row in Projects list
+   - Position: Right side (Actions column)
+   - Style: Red danger button with trash icon or "Delete" text
+
+2. Confirmation Dialog
+   - Show modal when delete clicked
+   - Title: Delete Project
+   - Warning: This will delete project and all tasks
+   - Buttons: Cancel and Delete
+
+3. API Integration
+   - Call DELETE /api/projects/PROJECT_ID
+   - On success: Remove from UI, show success message
+   - On error: Show error alert
+
+4. Visual Feedback
+   - Loading state during delete
+   - Animation when removed
+   - Toast notification on success
+
+TESTING:
+- Create test project
+- Click delete
+- Confirm in dialog
+- Verify removed from list
+
+Complete this fix and report back.

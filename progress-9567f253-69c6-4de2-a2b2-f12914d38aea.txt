@@ -1,0 +1,55 @@
+# Progress Log for Run 9567f253-69c6-4de2-a2b2-f12914d38aea
+
+## Story fix-009: Add secure logging configuration to prevent sensitive data leakage
+
+### Changes Made:
+1. Created `secure_logging.py` - A comprehensive secure logging module with:
+   - `SensitiveDataFilter` class that redacts sensitive data from log messages
+   - Patterns to detect and mask: API keys, secrets, tokens, passwords, emails, wallet addresses, bearer tokens
+   - `setup_secure_logging()` function for easy logger configuration
+   - `add_secure_filter_to_existing_logger()` for third-party library integration
+
+2. Updated `enhanced_trader.py`:
+   - Replaced `logging.basicConfig` with secure logging setup
+   - Imported and uses `setup_secure_logging` from secure_logging module
+
+3. Updated `gordon_gatekeeper.py`:
+   - Added secure logging import and setup
+   - Changed `_log_decision` method to use secure logger instead of direct file writing
+
+4. Updated `autonomous_trader.py`:
+   - Added secure logging import and setup
+
+5. Updated `binance_trader.py`:
+   - Added secure logging import and setup
+
+6. Updated `gordon_signal_logic_v2.py`:
+   - Replaced basic logging setup with secure logging
+
+7. Created `test_secure_logging.py` - Comprehensive regression tests:
+   - Tests for API key redaction
+   - Tests for secret/token/password redaction
+   - Tests for email and wallet address redaction
+   - Tests for URL parameter redaction
+   - Tests verifying all trading bots import secure logging
+
+### Test Results:
+- All 14 regression tests pass
+- Python syntax validation passes for all modified files
+- Existing unit tests (test_gordon_commands.py) still pass
+
+### Security Improvements:
+- API keys (64-char hex) are now masked as ***API_KEY_REDACTED***
+- API secrets are now masked as ***SECRET_REDACTED***
+- Telegram tokens are now masked as ***TOKEN_REDACTED***
+- Passwords are now masked as ***PASSWORD_REDACTED***
+- Email addresses are now masked as ***EMAIL_REDACTED***
+- Crypto wallet addresses are now masked as ***WALLET_REDACTED***
+- URL tokens are now masked as ***REDACTED***
+
+### Commit:
+fix(security): add secure logging to prevent sensitive data leakage
+
+- Created secure_logging.py with SensitiveDataFilter
+- Updated all trading bots to use secure logging
+- Added comprehensive regression tests

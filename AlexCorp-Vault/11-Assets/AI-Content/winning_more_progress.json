@@ -1,0 +1,61 @@
+[
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/fNC0A9BP2NyIKKhTIufiM9tYfZZWiux0RS2jgsxNSqZnRcQsA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/16_Winning_Batch_More/MYLARA_WIN_01_20260216_155651.png",
+    "prompt": "MYLARA, cinematic fashion portrait, wearing elegant silk slip dress, luxury hotel suite, morning lig"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/1UfKb65zAZzXHCEx7LwiYqps6PrgwWfi9IzTSSBrOR2KJOIWA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/16_Winning_Batch_More/MYLARA_WIN_02_20260216_155715.png",
+    "prompt": "MYLARA, fashion editorial, wearing designer lingerie, styled bedroom with white linens, soft diffuse"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/dl3xoDU7cF4YKBE9SornHaIa8PJuOdnzhH8eEmCGGu8xEHELA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/16_Winning_Batch_More/MYLARA_WIN_03_20260216_155740.png",
+    "prompt": "MYLARA, cinematic portrait, satin robe, luxury bathroom, marble tiles, golden hour light, sophistica"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/dUfrZotUXTWUHyXK9jMe6gMIX3fZIX7A5vzwg9Zm9wF4TcQsA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/16_Winning_Batch_More/MYLARA_WIN_04_20260216_155805.png",
+    "prompt": "MYLARA, high fashion editorial, bodycon evening dress, penthouse balcony, city skyline at dusk, glam"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/Yt7uPcfRf8vBbksieyl77ge4Fvb0an9psYfjn2G4ezF6kiDiF/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/16_Winning_Batch_More/MYLARA_WIN_05_20260216_155828.png",
+    "prompt": "MYLARA, casual street style, loose white tank top, denim shorts, confident pose, urban background, n"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/95jkinB5CoIPIxYA0BR74yVG1fwkibNZeiLLfreEaSuuq4gYB/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/16_Winning_Batch_More/MYLARA_WIN_06_20260216_155852.png",
+    "prompt": "MYLARA, summer casual, cropped top, high-waisted jeans, rooftop terrace, sunny day, relaxed pose, yo"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/N47a8Zbb7F4WKJBV5sdNlWOfdR96O82jgDwOs1u6NKdhFHELA/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/16_Winning_Batch_More/MYLARA_WIN_07_20260216_155915.png",
+    "prompt": "MYLARA, cinematic portrait, soft natural window light, realistic skin tones, shallow depth of field,"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/fKEBmFFn2s3EaCyb63VBbgFeH1kWr0HcE49g2f8ewIYyt4gYB/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/16_Winning_Batch_More/MYLARA_WIN_08_20260216_155940.png",
+    "prompt": "MYLARA, portrait photography, moody atmosphere, natural curves, textured fabrics, dramatic lighting,"
+  },
+  {
+    "success": false,
+    "error": "All generated images contained NSFW content. Try running it again with a different prompt.",
+    "prompt": "MYLARA, resort wear, elegant one-piece swimsuit, tropical poolside, palm trees, luxury vacation, con"
+  },
+  {
+    "success": true,
+    "url": "https://replicate.delivery/xezq/9E2pwUpPfUQfaEPeczYcTqvxUcKknc1seWkj9vUicGNpw4gYB/out-0.png",
+    "local_path": "/Users/milfred/AlexCorp/AI_Content/Generated_Images/16_Winning_Batch_More/MYLARA_WIN_10_20260216_160026.png",
+    "prompt": "MYLARA, beach fashion, stylish sarong, Mediterranean coast, turquoise water, elegant vacation look, "
+  }
+]

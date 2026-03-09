@@ -1,0 +1,275 @@
+COMPREHENSIVE DETAILED INSTRUCTIONS FOR CLAUDE
+Date: March 9, 2026
+Priority: URGENT
+
+================================================================================
+TASK 1: ADD DELETE BUTTON TO EVERY PROJECT
+================================================================================
+
+PROBLEM STATEMENT:
+The user cannot delete existing projects from the dashboard. Currently, there is no visible delete button on any project row or card. For example, the user specifically mentioned wanting to delete the "Freqtrade Trading Bot" project but has no way to do so. This is a critical missing feature that prevents project management.
+
+REQUIREMENTS:
+
+1. VISIBLE DELETE BUTTON ON EACH PROJECT
+   - Location: Every project row/card must have a delete button
+   - Position: Right side of the project entry, in the Actions column or at the end of the project card
+   - Visibility: ALWAYS visible, not hidden behind hover states or dropdown menus
+   - Icon: Use trash can icon (🗑️) or text "Delete"
+   - Style: Red danger button to indicate destructive action
+   - Size: Small but clearly clickable
+
+2. DELETE CONFIRMATION MODAL
+   - Trigger: Clicking delete button opens a modal dialog
+   - Title: "Delete Project?"
+   - Message: "This will permanently delete '[Project Name]' and all associated tasks. This action cannot be undone."
+   - Buttons: 
+     * [Cancel] - Gray/secondary button, closes modal without action
+     * [Delete] - Red/danger button, confirms deletion
+   - Design: Use existing modal component style from dashboard
+   - Backdrop: Darken background when modal is open
+   - Close: Click outside modal or X button to cancel
+
+3. API INTEGRATION
+   - Endpoint: DELETE /api/projects/{project_id}
+   - Headers: Include credentials and Content-Type: application/json
+   - Request body: None needed for DELETE
+   - Success response (200): 
+     * Remove project from UI immediately
+     * Show success toast notification
+     * Update project count if displayed
+   - Error response (4xx/5xx):
+     * Show error message in modal or toast
+     * Keep modal open on error
+     * Do not remove project from UI on error
+
+4. LOADING AND FEEDBACK STATES
+   - On delete click: Show loading spinner on delete button
+   - During API call: Disable both Cancel and Delete buttons
+   - On success: 
+     * Close modal
+     * Animate project removal (fade out or slide out)
+     * Show toast: "Project '[Name]' deleted successfully"
+     * Toast should auto-dismiss after 3 seconds
+   - On error:
+     * Keep modal open
+     * Show error message in red below buttons
+     * Re-enable buttons
+     * Example error: "Failed to delete project. Please try again."
+
+5. TESTING REQUIREMENTS
+   Create a test project named "Test Delete Project" and verify:
+   - [ ] Delete button is visible on the project
+   - [ ] Clicking delete opens confirmation modal
+   - [ ] Cancel button closes modal without deleting
+   - [ ] Delete button calls API correctly
+   - [ ] Project is removed from list after successful delete
+   - [ ] Success toast appears
+   - [ ] Try to delete "Freqtrade Trading Bot" project (user's specific request)
+   - [ ] Verify deleted project cannot be accessed anymore
+
+6. EDGE CASES TO HANDLE
+   - Project with many tasks: Should still delete successfully
+   - Network error: Show appropriate error message
+   - User clicks delete multiple times rapidly: Prevent duplicate API calls
+   - Project already deleted (race condition): Show "Project not found" error
+
+CODE LOCATION:
+- Projects list rendering: dashboard.js, look for renderProjects or similar function
+- Modal component: Use existing modal from dashboard
+- API call: Use existing fetchData or apiDelete functions
+- Toast notifications: Use existing toast system
+
+ACCEPTANCE CRITERIA:
+- Every project has a visible delete button
+- Delete confirmation modal appears on click
+- Project is successfully deleted via API
+- UI updates immediately after deletion
+- User can delete "Freqtrade Trading Bot" project
+
+================================================================================
+TASK 2: CREATE HAWK'S OFFICE SPACE (DESK)
+================================================================================
+
+CONCEPT:
+Hawk is a Code Reviewer agent that needs a dedicated workspace ("office" or "desk") where all review-related files, logs, and templates are stored. This creates a professional workspace for the agent.
+
+DIRECTORY STRUCTURE TO CREATE:
+
+/Users/milfred/.openclaw/agents/hawk/
+├── IDENTITY.md (already exists)
+├── SOUL.md (already exists)
+├── workspace/
+│   ├── README.md
+│   ├── review-checklist.md
+│   └── template.md
+├── logs/
+│   └── activity.log
+└── reviews/
+    ├── pending/
+    └── completed/
+
+DETAILED FILE CREATION:
+
+1. CREATE DIRECTORIES
+   Run these commands:
+   ```
+   mkdir -p /Users/milfred/.openclaw/agents/hawk/workspace
+   mkdir -p /Users/milfred/.openclaw/agents/hawk/logs
+   mkdir -p /Users/milfred/.openclaw/agents/hawk/reviews/pending
+   mkdir -p /Users/milfred/.openclaw/agents/hawk/reviews/completed
+   ```
+
+2. CREATE workspace/README.md
+   Content:
+   ```markdown
+   # Hawk's Workspace - Code Review Office
+   
+   ## Agent Identity
+   - **Name:** Hawk
+   - **Role:** Senior Code Reviewer
+   - **Icon:** 🦅
+   - **Reports to:** Alex (Human)
+   - **Works with:** Claude (Development Agent)
+   
+   ## Purpose
+   Review all code written by Claude before deployment to ensure quality,
+   catch bugs, and enforce best practices.
+   
+   ## Workspace Organization
+   - `/workspace/` - Documentation and templates
+   - `/logs/` - Activity and review logs
+   - `/reviews/pending/` - Code reviews awaiting completion
+   - `/reviews/completed/` - Finished code reviews
+   
+   ## Review Process
+   1. Receive code submission from Claude
+   2. Analyze code against checklist
+   3. Document findings
+   4. Approve or reject with feedback
+   5. If rejected, return to Claude for fixes
+   6. Re-review until approved
+   
+   ## Office Hours
+   Always available for code reviews.
+   ```
+
+3. CREATE workspace/review-checklist.md
+   Content:
+   ```markdown
+   # Code Review Checklist
+   
+   ## Functionality
+   - [ ] Code works as intended
+   - [ ] No syntax errors
+   - [ ] No runtime errors
+   - [ ] Edge cases handled
+   
+   ## Security
+   - [ ] No SQL injection vulnerabilities
+   - [ ] No XSS vulnerabilities
+   - [ ] Input validation present
+   - [ ] No hardcoded secrets
+   
+   ## Performance
+   - [ ] No unnecessary loops
+   - [ ] Efficient data structures
+   - [ ] No memory leaks
+   - [ ] Reasonable execution time
+   
+   ## Code Quality
+   - [ ] Readable and maintainable
+   - [ ] Consistent naming conventions
+   - [ ] Proper comments where needed
+   - [ ] Follows project style guide
+   
+   ## Testing
+   - [ ] Unit tests included (if applicable)
+   - [ ] Manual testing performed
+   - [ ] Error scenarios tested
+   ```
+
+4. CREATE workspace/template.md
+   Content:
+   ```markdown
+   # Code Review Report Template
+   
+   ## Review Information
+   - **Project:** [Project Name]
+   - **File(s):** [File paths]
+   - **Reviewer:** Hawk 🦅
+   - **Date:** [Review Date]
+   - **Status:** [Pending / Approved / Rejected]
+   
+   ## Summary
+   Brief overview of the code changes and overall assessment.
+   
+   ## Issues Found
+   
+   ### [Issue #1] - [Severity: High/Medium/Low]
+   **Description:** [Detailed description of the issue]
+   **Location:** [File and line number]
+   **Recommendation:** [How to fix it]
+   
+   ### [Issue #2] - [Severity: High/Medium/Low]
+   **Description:** [Detailed description of the issue]
+   **Location:** [File and line number]
+   **Recommendation:** [How to fix it]
+   
+   ## Positive Aspects
+   - [What was done well]
+   - [Good practices observed]
+   
+   ## Final Decision
+   - [ ] **Approved** - Code meets standards, ready for deployment
+   - [ ] **Rejected** - Issues must be fixed before deployment
+   
+   ## Next Steps
+   If rejected:
+   1. Fix identified issues
+   2. Re-submit for review
+   3. Hawk will re-review
+   ```
+
+5. CREATE logs/activity.log
+   Content:
+   ```
+   Hawk Activity Log
+   =================
+   
+   [2026-03-09 20:00:00] Office space created
+   [2026-03-09 20:00:01] Workspace initialized
+   [2026-03-09 20:00:02] Ready for code reviews
+   
+   ```
+
+VERIFICATION:
+After creating all files, verify:
+- [ ] All directories exist
+- [ ] All files have correct content
+- [ ] File permissions allow reading/writing
+- [ ] Hawk's office is ready for use
+
+================================================================================
+COMPLETION REPORT
+================================================================================
+
+When both tasks are complete, report back with:
+
+TASK 1 - DELETE BUTTON:
+- [ ] Delete button visible on all projects
+- [ ] Tested with "Freqtrade Trading Bot" project
+- [ ] Deletion works end-to-end
+- [ ] User can successfully delete projects
+
+TASK 2 - HAWK'S OFFICE:
+- [ ] All directories created
+- [ ] All files created with proper content
+- [ ] Office space is ready
+- [ ] Hawk has a professional workspace
+
+Report: "Both tasks completed successfully. Ready for Alex to verify."
+
+================================================================================
+END OF INSTRUCTIONS
+================================================================================
